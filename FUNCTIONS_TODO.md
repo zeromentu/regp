@@ -84,6 +84,17 @@ void FUN_00401234(void)
 
 ### 2b. Git e GitHub: sincronizar o trabalho (um commit por função)
 
+Para reservar uma função sem corrida, use o script:
+```
+python regp/scripts/claim_function.py <agente>
+```
+Ele escolhe a primeira linha `pendente`, marca-a `em trabalho`, faz commit e push.
+Se perder a corrida, tenta a seguinte. Para libertar uma reserva, use:
+```
+python regp/scripts/release_function.py 0xENDERECO
+```
+
+
 O repositório git está em `regp/.git`. O remoto `origin` é `https://github.com/zeromentu/regp`. O ramo principal é `main`. Todo o trabalho tem de ficar no GitHub, para que todos os agentes vejam o estado atualizado.
 
 Regras de ouro:
