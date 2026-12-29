@@ -1800,7 +1800,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x4627bc | FUN_004627bc | pendente |  |  |  |  |
 | 0x4627d4 | FUN_004627d4 | pendente |  |  |  |  |
 | 0x462860 | __ftol | pendente |  |  |  |  |
-| 0x46291a | FUN_0046291a | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x46291a | FUN_0046291a | concluida | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_0046291a.cpp; 98.7% |
 | 0x462950 | FUN_00462950 | pendente |  |  |  |  |
 | 0x46296d | FUN_0046296d | pendente |  |  |  |  |
 | 0x462a1b | FUN_00462a1b | pendente |  |  |  |  |
