@@ -1151,8 +1151,9 @@ void FUN_4032a0(void)
     local[2] = *(int *)((char *)q + 0x22fc);
     FUN_44ec00(*(int *)((char *)g_4722d0 + 0xac) + 0x22ec, (int)local);
     q = *(int *)((char *)g_4722d0 + 0xac);
-    ((int *)((char *)q + 0x22cc))[0] = local[0];
-    ((int *)((char *)q + 0x22cc))[1] = local[1];
-    ((int *)((char *)q + 0x22cc))[2] = local[2];
-    ((int *)((char *)q + 0x22cc))[3] = local[3];
+    { int *r = (int *)((char *)q + 0x22cc);
+    r[0] = local[0];
+    r[1] = local[1];
+    r[2] = local[2];
+    r[3] = local[3]; }
 }
