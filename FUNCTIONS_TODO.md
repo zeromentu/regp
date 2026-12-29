@@ -227,7 +227,7 @@ cd regp/build
 7. Marque a linha como `concluida`, preencha `Data fim` e `Notas` (`funcs/FUN_xxxxxxxx.cpp; XX%`) e regenere o relatório em `regp/status/`.
 8. Faça commit e push só dos seus ficheiros (secção 2b). Se usar um ramo próprio, faça merge/Pull Request para o `main`.
 
-Resumo (2026-12-29): 1938 pendentes, 0 em trabalho, 67 concluídas.
+Resumo (2026-12-29): 1927 pendentes, 1 em trabalho, 70 concluídas.
 
 | Endereço | Função | Estado | Agente | Data início | Data fim | Notas |
 |---|---|---|---|---|---|---|
@@ -236,7 +236,7 @@ Resumo (2026-12-29): 1938 pendentes, 0 em trabalho, 67 concluídas.
 | 0x4011c0 | FUN_004011c0 | concluida | Nemotron | 2026-12-29 | 2026-12-29 | Game.cpp; best-effort, sem Ghidra |
 | 0x4011f0 | FUN_004011f0 | concluida | Nemotron | 2026-12-29 | 2026-12-29 | Game.cpp; 68.97% |
 | 0x401220 | FUN_00401220 | em trabalho | Qwen | 2026-12-29 |  |  |
-| 0x401770 | FUN_00401770 | pendente |  |  |  |  |
+| 0x401770 | FUN_00401770 | em trabalho | Buffy | 2026-12-29 |  |  |
 | 0x401b00 | FUN_00401b00 | pendente |  |  |  |  |
 | 0x401d40 | FUN_00401d40 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 81.82% |
 | 0x401d70 | FUN_00401d70 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 95% |
@@ -265,7 +265,7 @@ Resumo (2026-12-29): 1938 pendentes, 0 em trabalho, 67 concluídas.
 | 0x403180 | FUN_00403180 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 95.45% |
 | 0x4031e0 | FUN_004031e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 96.15% |
 | 0x403240 | FUN_00403240 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 96.15% |
-| 0x4032a0 | FUN_004032a0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 50.91% |
+| 0x4032a0 | FUN_004032a0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 56.14% |
 | 0x403310 | FUN_00403310 | pendente |  |  |  |  |
 | 0x403340 | FUN_00403340 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 57.53% |
 | 0x403420 | FUN_00403420 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
