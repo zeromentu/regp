@@ -333,7 +333,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x414350 | FUN_00414350 | pendente |  |  |  |  |
 | 0x414370 | FUN_00414370 | pendente |  |  |  |  |
 | 0x4143e0 | FUN_004143e0 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
-| 0x414420 | FUN_00414420 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x414420 | FUN_00414420 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x414460 | FUN_00414460 | pendente |  |  |  |  |
 | 0x414710 | FUN_00414710 | pendente |  |  |  |  |
 | 0x414940 | FUN_00414940 | pendente |  |  |  |  |
