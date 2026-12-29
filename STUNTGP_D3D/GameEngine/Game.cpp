@@ -10,6 +10,11 @@ float __cdecl FUN_42f1c0(int a1);
 // FUN_461150 is defined elsewhere; best-effort signature based on the call site.
 void __cdecl FUN_461150(int a1, int a2, int a3, int a4, int a5);
 
+// Functions implemented later in this file.
+void __fastcall FUN_44ee10(int *p);
+void __fastcall FUN_44f4e0(void *thisptr);
+void __fastcall FUN_44f1a0(void *thisptr, int unused, float p2, float p3, float p4, float p5, float p6, float p7, float p8, float p9, float p10, float p11, float p12, float p13, float p14, float p15, float p16, float p17);
+
 float __cdecl FUN_42f1c0(int a1)
 {
     return 0.0f;
@@ -29,6 +34,9 @@ void FUN_412910(void)
 }
 void FUN_44f4c0(void)
 {
+    FUN_44ee10((int *)g_61c3e8);
+    FUN_44f4e0((void *)g_61c3e8);
+    FUN_44ee10((int *)g_61c468);
 }
 void __fastcall FUN_44ec00(int a1, int a2)
 {
@@ -1021,6 +1029,66 @@ void __fastcall FUN_44ee10(int *p)
     p[14] = 0;
     p[15] = 0x3f800000;
 }
+
+// FUNCTION: STUNTGP_D3D 0x44f1a0
+void __fastcall FUN_44f1a0(void *thisptr, int unused, float p2, float p3, float p4, float p5, float p6, float p7, float p8, float p9, float p10, float p11, float p12, float p13, float p14, float p15, float p16, float p17)
+{
+    float *m = (float *)thisptr;
+    int k;
+    for (k = 0; k < 4; k++) {
+        float *pp = m + 4 * k;
+        float a = pp[0];
+        float b = pp[1];
+        float c = pp[2];
+        float d = pp[3];
+        float t0 = p14 * d + p2 * a + p10 * c + p6 * b;
+        float t1 = p15 * d + p3 * a + p11 * c + p7 * b;
+        float t2 = p16 * d + p4 * a + p12 * c + p8 * b;
+        float t3 = p17 * d + p5 * a + p13 * c + p9 * b;
+        pp[0] = t0;
+        pp[1] = t1;
+        pp[2] = t2;
+        pp[3] = t3;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x44f4e0
+void __fastcall FUN_44f4e0(void *thisptr)
+{
+    char *g = (char *)g_4722d0;
+    float fVar7 = *(float *)(g + 0xb8) * 4096.0f;
+    float fVar3 = *(float *)(g + 0xb0);
+    float fVar4 = *(float *)(g + 0xb4);
+    float fVar5 = *(float *)(g + 0xbc);
+    float fVar6 = *(float *)(g + 0xc0);
+    float fVar1 = *(float *)(g + 0xbc);
+    float fVar2 = *(float *)(g + 0xc0);
+
+    FUN_44ee10((int *)thisptr);
+
+    fVar3 = fVar3 + fVar3;
+
+    FUN_44f1a0(thisptr, 0,
+        1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,
+        (fVar5 - fVar1) / fVar3, (fVar6 - fVar2) / fVar3,
+        1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f);
+
+    FUN_44f1a0(thisptr, 0,
+        fVar3 / (fVar5 + fVar1), 0.0f, 0.0f, 0.0f, 0.0f,
+        fVar3 / (fVar6 + fVar2), 0.0f, 0.0f, 0.0f, 0.0f,
+        1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f);
+
+    fVar1 = fVar7 - fVar4;
+
+    FUN_44f1a0(thisptr, 0,
+        1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f,
+        fVar7 / fVar1, 1.0f, 0.0f, 0.0f,
+        -(fVar7 * fVar4) / fVar1, 0.0f);
+
+    g_61c538 = *(int *)((char *)thisptr + 0x38);
+    g_61c534 = 1.0f / *(float *)((char *)thisptr + 0x28);
+}
+
 
 // FUNCTION: STUNTGP_D3D 0x401de0
 void FUN_401de0(void)
