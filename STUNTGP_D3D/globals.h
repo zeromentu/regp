@@ -5,6 +5,7 @@
 #include <windows.h>
 
 extern BOOL g_612994;
+extern int g_61299c;
 
 extern void *g_571fd4;
 
@@ -62,6 +63,11 @@ extern int g_60f2a4;
 extern int g_60f2a8;
 extern int g_60f2ac;
 extern int g_60dfa0;
+extern int g_60f2b0;
+extern int g_60f2b4;
+extern int g_60d680;
+
+extern int g_60f048[0x258];
 
 extern int g_489790;
 extern int g_489794;
@@ -74,6 +80,14 @@ extern int g_60d734;
 extern int g_60d738;
 
 extern void *g_4722d0;
+extern int g_472030[14];
+extern int g_472034[14];
+extern int g_472038[14];
+extern int g_47203c[14];
+extern int g_472040[14];
+extern int g_472044[14];
+extern int g_472048[14];
+extern int g_47220c;
 extern int g_61c3e8[16];
 extern int g_61c468[16];
 extern float g_61c534;
@@ -106,11 +120,16 @@ extern int g_5728d4;
 
 extern int g_496990[0x4e0];
 
+extern int g_49c830[0x1dc9];
+extern int g_49c89c[0x1dc9];
+
 extern int g_497d10;
 extern int g_497d14;
 extern int g_497d18;
 
 extern int g_4722d8[0x400];
+extern int g_499f88;
+extern int g_499f8c;
 extern int g_499f90;
 extern int g_499f94;
 extern void *g_624478;
@@ -184,4 +203,33 @@ extern const float g_46e1f8;
 extern const float g_46e1fc;
 extern const float g_46e200;
 extern FontEntry g_4720d8[12];
+
+// GLOBAL: STUNTGP_D3D 0x62df38
+extern int g_62df38;
+// GLOBAL: STUNTGP_D3D 0x62e088
+extern int g_62e088;
+// GLOBAL: STUNTGP_D3D 0x4982f4
+extern int *g_4982f4;
+// GLOBAL: STUNTGP_D3D 0x498420
+extern int g_498420;
+// GLOBAL: STUNTGP_D3D 0x498424
+extern int g_498424;
+// GLOBAL: STUNTGP_D3D 0x498428
+extern int g_498428;
+// GLOBAL: STUNTGP_D3D 0x49842c
+extern int g_49842c;
+
+// GLOBAL: STUNTGP_D3D 0x4722d0 (PTR_DAT_004722d0)
+extern char *PTR_DAT_004722d0;
+// GLOBAL: STUNTGP_D3D 0x498248 (DAT_00498248)
+extern int DAT_00498248;
+// GLOBAL: STUNTGP_D3D 0x4722d8 (DAT_004722d8)
+extern int DAT_004722d8;
+// GLOBAL: STUNTGP_D3D 0x497d10 (DAT_00497d10)
+extern int DAT_00497d10;
+
+// GLOBAL: STUNTGP_D3D 0x48a5d8 (DAT_0048a5d8)
+extern int DAT_0048a5d8;
+// GLOBAL: STUNTGP_D3D 0x4945d8 (PTR_DAT_004945d8)
+extern void *PTR_DAT_004945d8;
 #endif /* GLOBALS_H */
