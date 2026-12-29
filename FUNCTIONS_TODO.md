@@ -62,7 +62,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x404280 | FUN_00404280 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403f40 (FUN_00403f40; agente: 0x405370), 0x404310 (FUN_00404310) |
 | 0x404310 | FUN_00404310 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  |  |
 | 0x404360 | FUN_00404360 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 67.86% |
-| 0x404450 | FUN_00404450 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x404450 | FUN_00404450 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403bc0 (FUN_00403bc0; agente: agent-641235aa47864876945ebdce0952fbe4), 0x428520 (FUN_00428520), 0x46291a (FUN_0046291a) |
 | 0x4051e0 | FUN_004051e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x405210 | FUN_00405210 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x4039b0 (FUN_004039b0; agente: --agent-id), 0x404450 (FUN_00404450; agente: agent-641235aa47864876945ebdce0952fbe4) |
 | 0x405260 | FUN_00405260 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x4064b0 (FUN_004064b0), 0x428800 (FUN_00428800) |
