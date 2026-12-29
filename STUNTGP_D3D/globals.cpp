@@ -419,3 +419,31 @@ const double g_46e238 = 93206.75555555556;
 
 // GLOBAL: STUNTGP_D3D 0x46e240
 const double g_46e240 = -93206.75555555556;
+
+// GLOBAL: STUNTGP_D3D 0x46e1f4
+const float g_46e1f4 = 34.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1f8
+const float g_46e1f8 = 8.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1fc
+const float g_46e1fc = 0.75f;
+
+// GLOBAL: STUNTGP_D3D 0x46e200
+const float g_46e200 = 2.0f;
+
+// GLOBAL: STUNTGP_D3D 0x4720d8
+FontEntry g_4720d8[12] = {
+    { 0x0c, 4.0f, 4.0f, 192.0f, 256.0f, 47.0f, 63.0f },
+    { 0x0c, 4.0f, 260.0f, 192.0f, 512.0f, 47.0f, 63.0f },
+    { 0x0c, 4.0f, 516.0f, 192.0f, 768.0f, 47.0f, 63.0f },
+    { 0x0c, 4.0f, 772.0f, 192.0f, 1024.0f, 47.0f, 63.0f },
+    { 0x0c, 196.0f, 4.0f, 384.0f, 256.0f, 47.0f, 63.0f },
+    { 0x0c, 196.0f, 260.0f, 384.0f, 512.0f, 47.0f, 63.0f },
+    { 0x0c, 196.0f, 516.0f, 384.0f, 768.0f, 47.0f, 63.0f },
+    { 0x0c, 196.0f, 772.0f, 384.0f, 1024.0f, 47.0f, 63.0f },
+    { 0x0c, 388.0f, 4.0f, 576.0f, 256.0f, 47.0f, 63.0f },
+    { 0x0c, 388.0f, 260.0f, 576.0f, 512.0f, 47.0f, 63.0f },
+    { 0x0c, 388.0f, 516.0f, 576.0f, 768.0f, 47.0f, 63.0f },
+    { 0x6425, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f }
+};

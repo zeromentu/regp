@@ -237,7 +237,7 @@ Resumo (2026-12-29): 1927 pendentes, 1 em trabalho, 70 concluídas.
 | 0x4011f0 | FUN_004011f0 | concluida | Nemotron | 2026-12-29 | 2026-12-29 | Game.cpp; 68.97% |
 | 0x401220 | FUN_00401220 | em trabalho | Qwen | 2026-12-29 |  |  |
 | 0x401770 | FUN_00401770 | em trabalho | Buffy | 2026-12-29 |  |  |
-| 0x401b00 | FUN_00401b00 | em trabalho | Kilo | 2026-12-29 |  |  |
+| 0x401b00 | FUN_00401b00 | concluida | Kilo | 2026-12-29 | 2026-12-29 | funcs/FUN_00401b00.cpp; 32.03% |
 | 0x401d40 | FUN_00401d40 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 81.82% |
 | 0x401d70 | FUN_00401d70 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 95% |
 | 0x401de0 | FUN_00401de0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |

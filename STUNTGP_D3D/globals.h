@@ -168,4 +168,15 @@ extern int g_60d760;
 extern char g_49a1f8[];
 extern const double g_46e238;
 extern const double g_46e240;
+
+struct FontEntry {
+    int a;
+    float b, c, d, e, f, g;
+};
+
+extern const float g_46e1f4;
+extern const float g_46e1f8;
+extern const float g_46e1fc;
+extern const float g_46e200;
+extern FontEntry g_4720d8[12];
 #endif /* GLOBALS_H */
