@@ -54,7 +54,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x403770 | FUN_00403770 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 34.04% |
 | 0x403800 | FUN_00403800 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 62.32% |
 | 0x4038c0 | FUN_004038c0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 60.53% |
-| 0x4039b0 | FUN_004039b0 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x4039b0 | FUN_004039b0 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x403bc0 | FUN_00403bc0 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x403c80 | FUN_00403c80 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x405370 (FUN_00405370), 0x4288d0 (FUN_004288d0), 0x44ed40 (FUN_0044ed40; agente: agent-09f9fb3fd186429cb40b27f4e3928f3c) |
 | 0x403e80 | FUN_00403e80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 82.35% |
