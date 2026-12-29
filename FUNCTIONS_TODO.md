@@ -54,7 +54,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x403770 | FUN_00403770 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 34.04% |
 | 0x403800 | FUN_00403800 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 62.32% |
 | 0x4038c0 | FUN_004038c0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 60.53% |
-| 0x4039b0 | FUN_004039b0 | pendente |  |  |  |  |
+| 0x4039b0 | FUN_004039b0 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x403bc0 | FUN_00403bc0 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x403c80 | FUN_00403c80 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x405370 (FUN_00405370), 0x4288d0 (FUN_004288d0), 0x44ed40 (FUN_0044ed40; agente: agent-09f9fb3fd186429cb40b27f4e3928f3c) |
 | 0x403e80 | FUN_00403e80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 82.35% |
@@ -332,8 +332,8 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x414130 | FUN_00414130 | pendente |  |  |  |  |
 | 0x414350 | FUN_00414350 | pendente |  |  |  |  |
 | 0x414370 | FUN_00414370 | pendente |  |  |  |  |
-| 0x4143e0 | FUN_004143e0 | pendente |  |  |  |  |
-| 0x414420 | FUN_00414420 | pendente |  |  |  |  |
+| 0x4143e0 | FUN_004143e0 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x414420 | FUN_00414420 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x414460 | FUN_00414460 | pendente |  |  |  |  |
 | 0x414710 | FUN_00414710 | pendente |  |  |  |  |
 | 0x414940 | FUN_00414940 | pendente |  |  |  |  |
@@ -1436,7 +1436,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x44ec00 | FUN_0044ec00 | pendente |  |  |  |  |
 | 0x44ecb0 | FUN_0044ecb0 | pendente |  |  |  |  |
 | 0x44ed40 | FUN_0044ed40 | pronta | agent-09f9fb3fd186429cb40b27f4e3928f3c | 2026-12-29 |  |  |
-| 0x44eda0 | FUN_0044eda0 | pendente |  |  |  |  |
+| 0x44eda0 | FUN_0044eda0 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x44ee00 | FUN_0044ee00 | pendente |  |  |  |  |
 | 0x44ee10 | FUN_0044ee10 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x44ee50 | FUN_0044ee50 | pendente |  |  |  |  |
@@ -1800,7 +1800,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x4627bc | FUN_004627bc | pendente |  |  |  |  |
 | 0x4627d4 | FUN_004627d4 | pendente |  |  |  |  |
 | 0x462860 | __ftol | pendente |  |  |  |  |
-| 0x46291a | FUN_0046291a | pendente |  |  |  |  |
+| 0x46291a | FUN_0046291a | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x462950 | FUN_00462950 | pendente |  |  |  |  |
 | 0x46296d | FUN_0046296d | pendente |  |  |  |  |
 | 0x462a1b | FUN_00462a1b | pendente |  |  |  |  |
