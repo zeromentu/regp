@@ -27,7 +27,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x402420 | FUN_00402420 | pronta | agent-2a19f178f88744a090fbbd52ce45dc70 | 2026-12-29 |  |  |
 | 0x402580 | FUN_00402580 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x402590 | FUN_00402590 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 73.17% |
-| 0x4025d0 | FUN_004025d0 | em trabalho | Kilo | 2026-12-29 |  |  |
+| 0x4025d0 | FUN_004025d0 | pendente |  |  |  |  |
 | 0x4026e0 | FUN_004026e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 90% |
 | 0x402710 | FUN_00402710 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x4028d0 | FUN_004028d0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 80% |
@@ -45,7 +45,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x4031e0 | FUN_004031e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 96.15% |
 | 0x403240 | FUN_00403240 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 96.15% |
 | 0x4032a0 | FUN_004032a0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 56.14% |
-| 0x403310 | FUN_00403310 | em trabalho | Kilo | 2026-12-29 |  |  |
+| 0x403310 | FUN_00403310 | pendente |  |  |  |  |
 | 0x403340 | FUN_00403340 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 57.53% |
 | 0x403420 | FUN_00403420 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x403460 | FUN_00403460 | pronta | agent-ff02c5b0fb7a4fcca830cec112ac8769 | 2026-12-29 |  |  |
@@ -60,7 +60,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x403e80 | FUN_00403e80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 82.35% |
 | 0x403f40 | FUN_00403f40 | em trabalho | 0x405370 | 2026-12-29 |  |  |
 | 0x404280 | FUN_00404280 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403f40 (FUN_00403f40; agente: 0x405370), 0x404310 (FUN_00404310) |
-| 0x404310 | FUN_00404310 | em trabalho | 0x404310 | 2026-12-29 |  |  |
+| 0x404310 | FUN_00404310 | pendente |  |  |  |  |
 | 0x404360 | FUN_00404360 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 67.86% |
 | 0x404450 | FUN_00404450 | pendente |  |  |  |  |
 | 0x4051e0 | FUN_004051e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
