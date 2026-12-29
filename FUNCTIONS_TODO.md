@@ -245,7 +245,7 @@ Resumo (2026-12-29): 1927 pendentes, 1 em trabalho, 70 concluídas.
 | 0x401f00 | FUN_00401f00 | em trabalho | Flint | 2026-12-29 |  |  |
 | 0x4023d0 | FUN_004023d0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x4023f0 | FUN_004023f0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
-| 0x402420 | FUN_00402420 | pendente |  |  |  |  |
+| 0x402420 | FUN_00402420 | em trabalho | Kilo | 2026-12-29 |  |  |
 | 0x402580 | FUN_00402580 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x402590 | FUN_00402590 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 73.17% |
 | 0x4025d0 | FUN_004025d0 | pendente |  |  |  |  |
