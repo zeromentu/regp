@@ -58,7 +58,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x403bc0 | FUN_00403bc0 | concluida | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_00403bc0.cpp; 98.7% |
 | 0x403c80 | FUN_00403c80 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x405370 (FUN_00405370), 0x4288d0 (FUN_004288d0), 0x44ed40 (FUN_0044ed40; agente: agent-09f9fb3fd186429cb40b27f4e3928f3c) |
 | 0x403e80 | FUN_00403e80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 82.35% |
-| 0x403f40 | FUN_00403f40 | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
+| 0x403f40 | FUN_00403f40 | pronta | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |  |
 | 0x404280 | FUN_00404280 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403f40 (FUN_00403f40; agente: 0x405370), 0x404310 (FUN_00404310) |
 | 0x404310 | FUN_00404310 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  |  |
 | 0x404360 | FUN_00404360 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 67.86% |
