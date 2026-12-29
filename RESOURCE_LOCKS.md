@@ -8,5 +8,5 @@ A reserva é publicada no `main` através de `lock_resource.py`.
 | globals | livre |  |  |  |
 | game_cpp | livre |  |  |  |
 | library_msvc | livre |  |  | Abrange `STUNTGP_D3D/library_msvc.h` |
-| reports | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |
+| reports | livre |  |  |  |
 | build | em trabalho | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  |
