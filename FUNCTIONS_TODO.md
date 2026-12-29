@@ -227,7 +227,7 @@ cd regp/build
 7. Marque a linha como `concluida`, preencha `Data fim` e `Notas` (`funcs/FUN_xxxxxxxx.cpp; XX%`) e regenere o relatório em `regp/status/`.
 8. Faça commit e push só dos seus ficheiros (secção 2b). Se usar um ramo próprio, faça merge/Pull Request para o `main`.
 
-Resumo (2026-12-29): 1927 pendentes, 1 em trabalho, 70 concluídas.
+Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 
 | Endereço | Função | Estado | Agente | Data início | Data fim | Notas |
 |---|---|---|---|---|---|---|
@@ -236,13 +236,13 @@ Resumo (2026-12-29): 1927 pendentes, 1 em trabalho, 70 concluídas.
 | 0x4011c0 | FUN_004011c0 | concluida | Nemotron | 2026-12-29 | 2026-12-29 | Game.cpp; best-effort, sem Ghidra |
 | 0x4011f0 | FUN_004011f0 | concluida | Nemotron | 2026-12-29 | 2026-12-29 | Game.cpp; 68.97% |
 | 0x401220 | FUN_00401220 | em trabalho | Qwen | 2026-12-29 |  |  |
-| 0x401770 | FUN_00401770 | em trabalho | Buffy | 2026-12-29 |  |  |
+| 0x401770 | FUN_00401770 | concluida | Buffy | 2026-12-29 | 2026-12-29 | 48.41% reccmp |
 | 0x401b00 | FUN_00401b00 | concluida | Kilo | 2026-12-29 | 2026-12-29 | funcs/FUN_00401b00.cpp; 32.03% |
 | 0x401d40 | FUN_00401d40 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 81.82% |
 | 0x401d70 | FUN_00401d70 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 95% |
 | 0x401de0 | FUN_00401de0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x401e50 | FUN_00401e50 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 40.28% |
-| 0x401f00 | FUN_00401f00 | em trabalho | Flint | 2026-12-29 |  |  |
+| 0x401f00 | FUN_00401f00 | concluida | Flint | 2026-12-29 | 2026-12-29 | funcs/FUN_00401f00.cpp; 23.14% |
 | 0x4023d0 | FUN_004023d0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x4023f0 | FUN_004023f0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x402420 | FUN_00402420 | em trabalho | Kilo | 2026-12-29 |  |  |
