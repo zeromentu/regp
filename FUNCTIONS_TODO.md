@@ -1667,7 +1667,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x44f050 | FUN_0044f050 | pendente |  |  |  |  |
 | 0x44f0e0 | FUN_0044f0e0 | pendente |  |  |  |  |
 | 0x44f150 | FUN_0044f150 | pendente |  |  |  |  |
-| 0x44f1a0 | FUN_0044f1a0 | pendente |  |  |  |  |
+| 0x44f1a0 | FUN_0044f1a0 | em trabalho | Buffy | 2026-12-29 |  |  |
 | 0x44f280 | FUN_0044f280 | pendente |  |  |  |  |
 | 0x44f360 | FUN_0044f360 | pendente |  |  |  |  |
 | 0x44f420 | FUN_0044f420 | pendente |  |  |  |  |
