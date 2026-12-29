@@ -1950,7 +1950,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x46aeb3 | FUN_0046aeb3 | pendente |  |  |  |  |
 | 0x46aec9 | FUN_0046aec9 | pendente |  |  |  |  |
 | 0x46aef6 | FUN_0046aef6 | pendente |  |  |  |  |
-| 0x46af23 | FUN_0046af23 | pendente |  |  |  |  |
+| 0x46af23 | FUN_0046af23 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-29 |  |  |
 | 0x46af9a | FUN_0046af9a | pendente |  |  |  |  |
 | 0x46affe | FUN_0046affe | pendente |  |  |  |  |
 | 0x46b0c0 | _memset | pendente |  |  |  |  |
