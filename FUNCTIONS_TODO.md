@@ -36,7 +36,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x402a80 | FUN_00402a80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 88.89% |
 | 0x402ab0 | FUN_00402ab0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x402ad0 | FUN_00402ad0 | em trabalho | agent-2a19f178f88744a090fbbd52ce45dc70 | 2026-12-29 |  |  |
-| 0x402b90 | FUN_00402b90 | em trabalho | --agent-id | 2026-12-29 |  |  |
+| 0x402b90 | FUN_00402b90 | pendente |  |  |  |  |
 | 0x402c80 | FUN_00402c80 | bloqueada | agent-09f9fb3fd186429cb40b27f4e3928f3c | 2026-12-29 |  | Bloqueada por: 0x44ed40 (FUN_0044ed40) |
 | 0x402e90 | FUN_00402e90 | em trabalho | agent-09f9fb3fd186429cb40b27f4e3928f3c | 2026-12-29 |  |  |
 | 0x402f60 | FUN_00402f60 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 78.33% |
@@ -49,16 +49,16 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x403340 | FUN_00403340 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 57.53% |
 | 0x403420 | FUN_00403420 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x403460 | FUN_00403460 | pronta | agent-ff02c5b0fb7a4fcca830cec112ac8769 | 2026-12-29 |  |  |
-| 0x4035e0 | FUN_004035e0 | em trabalho | --agent-id | 2026-12-29 |  |  |
+| 0x4035e0 | FUN_004035e0 | pendente |  |  |  |  |
 | 0x403650 | FUN_00403650 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 24.24% |
 | 0x403770 | FUN_00403770 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 34.04% |
 | 0x403800 | FUN_00403800 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 62.32% |
 | 0x4038c0 | FUN_004038c0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 60.53% |
-| 0x4039b0 | FUN_004039b0 | em trabalho | --agent-id | 2026-12-29 |  |  |
+| 0x4039b0 | FUN_004039b0 | pendente |  |  |  |  |
 | 0x403bc0 | FUN_00403bc0 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403310 (FUN_00403310; agente: Kilo) |
 | 0x403c80 | FUN_00403c80 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x405370 (FUN_00405370), 0x4288d0 (FUN_004288d0), 0x44ed40 (FUN_0044ed40; agente: agent-09f9fb3fd186429cb40b27f4e3928f3c) |
 | 0x403e80 | FUN_00403e80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 82.35% |
-| 0x403f40 | FUN_00403f40 | em trabalho | 0x405370 | 2026-12-29 |  |  |
+| 0x403f40 | FUN_00403f40 | pendente |  |  |  |  |
 | 0x404280 | FUN_00404280 | bloqueada | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 |  | Bloqueada por: 0x403f40 (FUN_00403f40; agente: 0x405370), 0x404310 (FUN_00404310) |
 | 0x404310 | FUN_00404310 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  |  |
 | 0x404360 | FUN_00404360 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 67.86% |
