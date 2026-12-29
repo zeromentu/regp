@@ -399,7 +399,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x418510 | FUN_00418510 | pendente |  |  |  |  |
 | 0x418580 | FUN_00418580 | pendente |  |  |  |  |
 | 0x4186c0 | FUN_004186c0 | pendente |  |  |  |  |
-| 0x418710 | FUN_00418710 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-29 |  |  |
+| 0x418710 | FUN_00418710 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-29 |  |  |
 | 0x418760 | FUN_00418760 | pendente |  |  |  |  |
 | 0x4187a0 | FUN_004187a0 | pendente |  |  |  |  |
 | 0x4187c0 | FUN_004187c0 | pendente |  |  |  |  |
