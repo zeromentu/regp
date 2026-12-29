@@ -117,6 +117,27 @@
 // LIBRARY: STUNTGP_D3D 0x463390
 // _strncpy
 
+// LIBRARY: STUNTGP_D3D 0x462ac3
+// _fopen
+
+// LIBRARY: STUNTGP_D3D 0x463a73
+// _fseek
+
+// LIBRARY: STUNTGP_D3D 0x46391b
+// _ftell
+
+// LIBRARY: STUNTGP_D3D 0x462a4d
+// _fclose
+
+// LIBRARY: STUNTGP_D3D 0x463729
+// _fread
+
+// LIBRARY: STUNTGP_D3D 0x463811
+// _fwrite
+
+// LIBRARY: STUNTGP_D3D 0x46dd90
+// __strcmpi
+
 // LIBRARY: LEGO1 0x1008c110
 // __strcmpi
 

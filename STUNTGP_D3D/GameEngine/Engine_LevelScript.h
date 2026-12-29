@@ -7,4 +7,6 @@
 #include "Engine_Memory.h"
 #include "io_wad.h"
 
+void Script_BeginSection(void *data, char *name);
+void Script_ParseGameSettings(void *data);
 void Script_ParseGameConfig();
