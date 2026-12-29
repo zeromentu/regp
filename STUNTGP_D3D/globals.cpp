@@ -156,6 +156,27 @@ int g_60d738 = 0;
 // GLOBAL: STUNTGP_D3D 0x4722d0
 void *g_4722d0 = NULL;
 
+// GLOBAL: STUNTGP_D3D 0x61c3e8
+int g_61c3e8[16] = {0};
+
+// GLOBAL: STUNTGP_D3D 0x61c468
+int g_61c468[16] = {0};
+
+// GLOBAL: STUNTGP_D3D 0x61c534
+float g_61c534 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x61c538
+int g_61c538 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x4864e8
+int g_4864e8[20] = {
+    0,0,0,0,
+    0x3f800000,0x3f800000,0x3f800000,0,
+    0,0,0xbf800000,0,
+    0,0,0,0,
+    0,0,0,0x02000000
+};
+
 // GLOBAL: STUNTGP_D3D 0x498248
 int g_498248[0x1d3 * 4];
 

@@ -253,7 +253,7 @@ Resumo (2026-12-29): 1927 pendentes, 0 em trabalho, 71 concluídas.
 | 0x402710 | FUN_00402710 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x4028d0 | FUN_004028d0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 80% |
 | 0x4028f0 | FUN_004028f0 | concluida | Flint | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
-| 0x402950 | FUN_00402950 | em trabalho | Buffy | 2026-12-29 |  |  |
+| 0x402950 | FUN_00402950 | concluida | Buffy | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_00402950.cpp; STUNTGP_D3D/globals.h; STUNTGP_D3D/globals.cpp; 32.62% |
 | 0x402a80 | FUN_00402a80 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 88.89% |
 | 0x402ab0 | FUN_00402ab0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | Game.cpp; 100% |
 | 0x402ad0 | FUN_00402ad0 | pendente |  |  |  |  |

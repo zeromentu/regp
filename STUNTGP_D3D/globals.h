@@ -74,6 +74,11 @@ extern int g_60d734;
 extern int g_60d738;
 
 extern void *g_4722d0;
+extern int g_61c3e8[16];
+extern int g_61c468[16];
+extern float g_61c534;
+extern int g_61c538;
+extern int g_4864e8[20];
 extern int g_498248[0x1d3 * 4];
 extern int g_498230;
 extern int g_498234;
