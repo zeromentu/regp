@@ -8,16 +8,16 @@ Mem_Entry MEM_DATA[MEM_SIZE + 1];
 int MEM_INITIALIZED;
 
 // GLOBAL: STUNTGP_D3D 0X589e14
-int MEM_KIND_NORMAL;
+unsigned int MEM_KIND_NORMAL;
 
 // GLOBAL: STUNTGP_D3D 0X589e18
-int MEM_KIND_RESILIENT;
+unsigned int MEM_KIND_RESILIENT;
 
 // GLOBAL: STUNTGP_D3D 0X589e1c
-int MEM_KIND_TOTAL;
+unsigned int MEM_KIND_TOTAL;
 
 // GLOBAL: STUNTGP_D3D 0x589e20
-int MEM_TOTAL_ALLOCATIONS;
+volatile int MEM_TOTAL_ALLOCATIONS;
 // GLOBAL: STUNTGP_D3D 0x589e24
 int MEM_ALWAYS_ZERO;
 
@@ -30,16 +30,15 @@ void *Mem_Alloc(size_t size, MemAllocType type)
     // Allocates size +0x24 bytes, to return 0x20 bytes aligned pointer
     // finds first free slot
     Mem_Entry *el = MEM_DATA;
-    int i = 0;
-    do
+    for (unsigned int i = 0; i < MEM_SIZE; i++)
     {
         if (el->dataWithPadding == NULL)
         {
             size_t totalSize = size + 0x24;
-            void *dataTotal = malloc(totalSize);
-            void *dataActual = (void *)((unsigned int)(&dataTotal + 0x20) & 0xffffffe0);
-            el->data = dataActual;
-            el->dataWithPadding = dataTotal;
+            void *dataWithPadding = malloc(totalSize);
+            void *data = (void *)(((unsigned int)dataWithPadding + 0x20) & 0xffffffe0);
+            el->data = data;
+            el->dataWithPadding = dataWithPadding;
             el->totalSize = totalSize;
             el->size = size;
             el->type = type;
@@ -47,24 +46,22 @@ void *Mem_Alloc(size_t size, MemAllocType type)
             MEM_TOTAL_ALLOCATIONS++;
             if (type == MEM_RESILIENT)
             {
-                MEM_KIND_RESILIENT++;
+                MEM_KIND_RESILIENT += totalSize;
             }
             else
             {
-                MEM_KIND_NORMAL++;
+                MEM_KIND_NORMAL += totalSize;
             }
-            if (MEM_KIND_TOTAL < MEM_KIND_NORMAL + MEM_KIND_RESILIENT)
+            if (MEM_KIND_NORMAL + MEM_KIND_RESILIENT > MEM_KIND_TOTAL)
             {
                 MEM_KIND_TOTAL = MEM_KIND_NORMAL + MEM_KIND_RESILIENT;
             }
-            // TODO zero the allocation
-            memset(dataActual, 0, size);
-            return dataActual;
+            memset(data, 0, size);
+            return data;
         }
         el++;
-        i++;
-    } while (i < MEM_SIZE);
-    return 0x0;
+    }
+    return NULL;
 }
 
 // gets optimizzed to dust?
@@ -83,11 +80,10 @@ void Mem_CleanupMemoryManager_Once()
 // FUNCTION: STUNTGP_D3D 0x42e980
 size_t Mem_Free(void *mem)
 {
-    Mem_Entry *el = MEM_DATA;
-    int i = 0;
     if (mem != NULL)
     {
-        do
+        Mem_Entry *el = MEM_DATA;
+        for (unsigned int i = 0; i < MEM_SIZE; i++)
         {
             if (mem == el->data)
             {
@@ -98,11 +94,11 @@ size_t Mem_Free(void *mem)
                 size_t totalSize = el->totalSize;
                 if (el->type == MEM_RESILIENT)
                 {
-                    MEM_KIND_RESILIENT--;
+                    MEM_KIND_RESILIENT -= totalSize;
                 }
                 else
                 {
-                    MEM_KIND_NORMAL--;
+                    MEM_KIND_NORMAL -= totalSize;
                 }
                 free(el->dataWithPadding);
                 el->data = NULL;
@@ -114,8 +110,7 @@ size_t Mem_Free(void *mem)
                 return totalSize;
             }
             el++;
-            i++;
-        } while (i < MEM_SIZE);
+        }
     }
     return 0;
 }
@@ -123,25 +118,32 @@ size_t Mem_Free(void *mem)
 // FUNCTION: STUNTGP_D3D 0x42ea00
 void Mem_FreeAllMemory()
 {
-    // TODO: what is going on in here?
     if (MEM_INITIALIZED == 1)
     {
-        int i = MEM_SIZE;
-        do
+        size_t keptResilient = 0;
+        size_t freed = 0;
+        int count = 0;
+        for (int i = MEM_SIZE - 1; i >= 0; i--)
         {
-            i--;
-            MemAllocType *typePointer = &MEM_DATA[0].type;
-            do
+            Mem_Entry *el = MEM_DATA;
+            for (int j = 0; j < MEM_SIZE; j++)
             {
-                if (((Mem_Entry *)(typePointer - 0x10) != NULL) && (typePointer[1] == MEM_ALWAYS_ZERO + i) &&
-                    ((*typePointer != MEM_RESILIENT || (MEM_CLEANUP_ONCE != 0))))
+                if ((el->data != NULL) && (el->number == MEM_ALWAYS_ZERO + i))
                 {
-                    // TODO: wrong calcualtions, we ned to get front of the struct
-                    Mem_Free((Mem_Entry *)(typePointer - 0x10));
-                };
-                typePointer++;
-            } while (typePointer < &MEM_DATA[MEM_SIZE].type);
-        } while (0 < i);
+                    if ((el->type == MEM_RESILIENT) && (MEM_CLEANUP_ONCE == 0))
+                    {
+                        keptResilient += el->totalSize;
+                    }
+                    else
+                    {
+                        freed += Mem_Free(el->data);
+                    }
+                    count++;
+                }
+                el++;
+            }
+        }
+        MEM_INITIALIZED = 0;
     }
 }
 

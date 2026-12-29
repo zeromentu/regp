@@ -62,17 +62,20 @@ void FUN_44e5d0()
     g_61c388 = g_61c37c;
 }
 
+// GLOBAL: STUNTGP_D3D 0x46eb9c
+const float g_FrameTimeScale = 0.06f;
+
 // FUNCTION: STUNTGP_D3D 0x44e610
 void FUN_44e610()
 {
     g_61c388 = g_61c390;
     g_61c390 = GetTickCount();
+    g_61c36c = (float)(g_61c390 - g_61c388) * g_FrameTimeScale;
     g_61c394 = g_61c394 + 1;
-    g_61c36c = (float)(g_61c390 - g_61c388) * 0.06;
     // if over a second?
-    if (1000 < g_61c390 - g_61c370)
+    if (g_61c390 - g_61c370 > 1000)
     {
-        g_61c39c = (g_61c394 * 1000 + g_61c35c * -1000) / (g_61c390 - g_61c370);
+        g_61c39c = (g_61c394 - g_61c35c) * 1000 / (g_61c390 - g_61c370);
         g_61c35c = g_61c394;
         g_61c370 = g_61c390;
     }
@@ -149,15 +152,15 @@ exit:
 
 // unused: STUNTGP_D3D 0x44e7a0
 
-// TODO: is this even correct? check assembly
-// STUB: STUNTGP_D3D 0x44e870
+// FUNCTION: STUNTGP_D3D 0x44e870
 void m_keyboard()
 {
     int i = 10;
-    for (i = 10; i >= 0; i--)
+    do
     {
-        GetKeyboardState(g_62d480[i]);
-    }
+        GetKeyboardState((PBYTE)g_62d480);
+        i--;
+    } while (i != 0);
 }
 
 // FUNCTION: STUNTGP_D3D 0x44e890
@@ -204,35 +207,61 @@ BOOL windowCreate(HINSTANCE hInstance, HINSTANCE hPrevInstance)
     // FUN_4229e0();
     FUN_422f30(g_dd4, &g_surface, &g_surface2, 640, 480, 8);
     m_keyboard();
-    return !FUN_4230b0(g_61c384, g_571fd4);
+    return !FUN_4230b0(&g_61c384, g_571fd4);
 }
 
 // FUNCTION: STUNTGP_D3D 0x44e9b0
-int surfaceExists(LPDIRECTDRAWSURFACE4 surface)
+int surfaceExists(LPDIRECTDRAWSURFACE4 *surface)
 {
-    if (surface)
+    LPDIRECTDRAWSURFACE4 s = *surface;
+    if (s != NULL)
     {
-        int res = surface->IsLost();
-        return res;
+        return ((int (__stdcall *)(LPDIRECTDRAWSURFACE4)) * (int *)(*(int *)s + 0x60))(s);
     }
     return 0;
 }
 
 // FUNCTION: STUNTGP_D3D 0x44e9c0
-int *FUN_44e9c0(int *param_1)
+int *FUN_44e9c0(int **param_1)
 {
-    if (param_1)
+    int *obj = *param_1;
+    if (obj != NULL)
     {
-        // TODO: objects
+        return (int *)((int (__stdcall *)(int *)) * (int *)(*obj + 0x6c))(obj);
     }
     return NULL;
 }
 
-// STUB: STUNTGP_D3D 0x4314c0
+struct CheckEntry
+{
+    int *first;
+    int padding;
+    int *second;
+    int padding2;
+};
+
+// GLOBAL: STUNTGP_D3D 0x5d91cc
+int g_CheckEntryCount;
+
+// GLOBAL: STUNTGP_D3D 0x5d91d0
+CheckEntry g_CheckEntries[32];
+
+// FUNCTION: STUNTGP_D3D 0x4314c0
 BOOL FUN_4314c0()
 {
-    if (false)
+    unsigned int i;
+    for (i = 0; i < (unsigned int)g_CheckEntryCount; i++)
     {
+        int *obj = g_CheckEntries[i].first;
+        if (obj != NULL && ((int (__stdcall *)(int *)) * (int *)(*obj + 0x60))(obj) != 0)
+        {
+            return 0;
+        }
+        obj = g_CheckEntries[i].second;
+        if (obj != NULL && ((int (__stdcall *)(int *)) * (int *)(*obj + 0x60))(obj) != 0)
+        {
+            return 0;
+        }
     }
     return 1;
 }
@@ -240,18 +269,17 @@ BOOL FUN_4314c0()
 // FUNCTION: STUNTGP_D3D 0x44e9d0
 void FUN_44e9d0()
 {
-    if (surfaceExists(g_surface) == DD_OK)
+    if (surfaceExists(&g_surface) == DD_OK)
     {
-        if (surfaceExists(g_surface2) == DD_OK)
+        if (surfaceExists(&g_surface2) == DD_OK)
         {
-            if (FUN_4314c0())
+            if (FUN_4314c0() == 1)
             {
                 return;
             }
         }
     }
     FUN_44e4b0(1);
-
     return;
 }
 

@@ -31,7 +31,7 @@ void FUN_422910();
 void FUN_422930();
 int ddGetMemory(LPDIRECTDRAW4 lpDD4, LPDWORD totalVideoMem, LPDWORD totalTextureMem, LPDWORD freeMem);
 void FUN_4229e0();
-void FUN_422a00();
+void FUN_422a00(LPDIRECTDRAWSURFACE4 *surface);
 void FUN_422a20();
 void FUN_422a60();
 void FUN_422a80();
@@ -47,7 +47,9 @@ void FUN_422ea0();
 int FUN_422f30(LPDIRECTDRAW4 lpDD4, LPDIRECTDRAWSURFACE4 *surface, LPDIRECTDRAWSURFACE4 *surface2, int width,
                int height, int depth);
 void FUN_423070();
-int FUN_4230b0(LPDIRECTDRAWPALETTE outPalette, void *sth);
+int FUN_4230b0(LPDIRECTDRAWPALETTE *outPalette, void *data);
+struct PaletteSource;
+void FUN_423070(PaletteSource *src);
 
 // GLOBAL: STUNTSP_D3D 0x5728dc
 extern int DAT_CAPS;

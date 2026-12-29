@@ -27,7 +27,7 @@ extern DWORD g_61c370;
 extern DWORD g_61c388;
 
 extern DWORD g_61c35c;
-extern DWORD g_61c36c;
+extern float g_61c36c;
 extern DWORD g_61c39c;
 
 extern char g_62ddfc;
@@ -49,4 +49,123 @@ extern int g_DD_DISPLAYRESWIDTH;
 extern int g_DD_DISPLAYRESHEIGHT;
 extern int g_DD_DISPLAYRESDEPTH;
 extern int g_005728d8_dd;
+
+extern char g_GraphicsDirectory[256];
+extern char g_SoundDirectory[128];
+
+extern char *g_589624;
+extern char g_61b640[128];
+extern char g_589604[128];
+extern int g_60f018;
+extern int g_60f2a0;
+extern int g_60f2a4;
+extern int g_60f2a8;
+extern int g_60f2ac;
+extern int g_60dfa0;
+
+extern int g_489790;
+extern int g_489794;
+extern int g_489798;
+extern int g_48979c;
+extern int g_62e0f8;
+extern int g_62e0f0;
+extern int g_62e0a8;
+extern int g_60d734;
+extern int g_60d738;
+
+extern void *g_4722d0;
+extern int g_498248[0x1d3 * 4];
+extern int g_498230;
+extern int g_498234;
+extern int g_498238;
+extern int g_612be8;
+extern int *g_636448;
+extern const float g_46e204;
+extern const float g_482678;
+extern const float g_48267c;
+extern const float g_482680;
+extern const float g_48266c;
+extern const float g_46e1e4;
+extern const float g_46e280;
+extern const float g_46e264;
+extern const float g_46e574;
+extern const float g_46e1d0;
+extern const float g_46e1d4;
+extern const float g_46e1d8;
+extern const float g_46e1dc;
+extern int g_474290[0x18];
+extern int *g_4d5bb8;
+extern int g_636428;
+extern int g_5727d4[0x40];
+extern int g_5728d4;
+
+extern int g_496990[0x4e0];
+
+extern int g_497d10;
+extern int g_497d14;
+extern int g_497d18;
+
+extern int g_4722d8[0x400];
+extern int g_499f90;
+extern int g_499f94;
+extern void *g_624478;
+extern int g_6244a4;
+extern float g_60f010;
+extern int g_612d10;
+extern void *g_612d14[64];
+
+extern const float g_46e1e8;
+extern const float g_46e1ec;
+extern const float g_46e220;
+extern const float g_46e22c;
+extern const float g_46e230;
+extern const float g_46e234;
+extern const float g_46e248;
+extern const float g_46e24c;
+extern const float g_46e254;
+extern const float g_46e258;
+extern const float g_46e290;
+extern const float g_46e294;
+extern const float g_46e298;
+extern const float g_46e2ac;
+extern const float g_46e2b0;
+extern const float g_46e2b4;
+extern const float g_46e2b8;
+
+extern const float g_46e25c;
+extern const float g_46e260;
+extern const float g_46e29c;
+extern const float g_46e2a0;
+extern const float g_46e310;
+extern const float g_46e314;
+extern const float g_46e348;
+
+extern void *g_612d18[64];
+extern float g_60f2fc;
+extern float g_60f2f8;
+extern float g_60f2f4;
+extern float g_60f308;
+extern float g_60f30c;
+extern float g_60f310;
+extern float g_60f314;
+extern float g_60f318;
+extern float g_60f31c;
+extern float g_60f320;
+extern float g_60f324;
+extern float g_497f20;
+extern float g_497f24;
+extern float g_497f28;
+extern float g_497f70;
+extern float g_497f74;
+extern float g_497f78;
+extern float g_497f80;
+extern float g_497f84;
+extern int g_576be0;
+extern int g_60d754;
+extern int g_60d758;
+extern int g_60d75c;
+extern int g_60d760;
+extern char g_49a1f8[];
+extern const double g_46e238;
+extern const double g_46e240;
 #endif /* GLOBALS_H */

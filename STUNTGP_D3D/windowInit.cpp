@@ -395,10 +395,20 @@ int ddGetMemory(LPDIRECTDRAW4 lpDD4, LPDWORD totalVideoMem, LPDWORD totalTexture
 // {
 // }
 
-// STUB: STUNTGP_D3D 0x422a00
+// GLOBAL: STUNTGP_D3D 0x5723d4
+PALETTEENTRY g_Palette[256];
+
+// GLOBAL: STUNTGP_D3D 0x5727d4
+LPDIRECTDRAWSURFACE4 g_Surfaces[64];
+
+// GLOBAL: STUNTGP_D3D 0x5728d4
+int g_SurfaceCount;
+
+// FUNCTION: STUNTGP_D3D 0x422a00
 void FUN_422a00(LPDIRECTDRAWSURFACE4 *surface)
 {
-    // TODO save surface to globals or sth
+    g_Surfaces[g_SurfaceCount] = *surface;
+    g_SurfaceCount++;
 }
 
 // STUB: STUNTGP_D3D 0x422a80
@@ -490,28 +500,168 @@ int FUN_422f30(LPDIRECTDRAW4 lpDD4, LPDIRECTDRAWSURFACE4 *surface, LPDIRECTDRAWS
     return 0;
 }
 
-// // STUB: STUNTGP_D3D 0x423070
-// void FUN_423070()
-// {
-// }
-
-// STUB: STUNTGP_D3D 0x4230b0
-int FUN_4230b0(LPDIRECTDRAWPALETTE outPalette, void *sth)
+struct PaletteSource
 {
-    // TODO: init static 256 palette
-    LPPALETTEENTRY pal;
-    int res = 0;
-    HDC hDC = GetDC(NULL);
-    int rasterCaps = GetDeviceCaps(hDC, RASTERCAPS);
-    if (rasterCaps & RC_PALETTE)
-    {
-        GetSystemPaletteEntries(hDC, 0, 256, pal);
-        // TODO
-        // int res2 = lpDD->CreatePalette(DDPCAPS_8BIT | DDPCAPS_INITIALIZE, pal, param_1, NULL);
-        // if (res2 == DD_OK) {
+    unsigned char first;
+    unsigned char red;
+    unsigned char green;
+    unsigned char blue;
+};
 
-        // }
+// FUNCTION: STUNTGP_D3D 0x423070
+void FUN_423070(PaletteSource *src)
+{
+    unsigned char *p = (unsigned char *)src;
+    for (int i = 0; i < 256; i++, p += 4)
+    {
+        g_Palette[i].peRed = p[1];
+        g_Palette[i].peGreen = p[2];
+        g_Palette[i].peBlue = p[3];
+        g_Palette[i].peFlags = 1;
+    }
+    g_Palette[0].peFlags = 0x40;
+    g_Palette[255].peFlags = 0x40;
+}
+
+// FUNCTION: STUNTGP_D3D 0x4230b0
+int FUN_4230b0(LPDIRECTDRAWPALETTE *outPalette, void *data)
+{
+    HDC hDC;
+    int res = 0;
+    hDC = GetDC(NULL);
+    if (GetDeviceCaps(hDC, RASTERCAPS) & RC_PALETTE)
+    {
+        GetSystemPaletteEntries(hDC, 0, 256, g_Palette);
+        FUN_423070((PaletteSource *)data);
+        res = (g_dd->CreatePalette(DDPCAPS_8BIT | DDPCAPS_INITIALIZE, g_Palette, outPalette, NULL) == DD_OK);
+        if (res)
+        {
+            LPDIRECTDRAWPALETTE palette = *outPalette;
+            g_surface->SetPalette(palette);
+            res = g_surface2->SetPalette(palette);
+        }
     }
     ReleaseDC(NULL, hDC);
     return res;
+}
+
+// FUNCTION: STUNTGP_D3D 0x422880
+void __fastcall FUN_422880(int *param_1)
+{
+    int *piVar1 = (int *)*param_1;
+    if (piVar1 != NULL)
+    {
+        ((void (__stdcall *)(int *))*(int *)(*piVar1 + 8))(piVar1);
+        *param_1 = 0;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x4228a0
+void __fastcall FUN_4228a0(int *param_1)
+{
+    int *piVar1 = (int *)*param_1;
+    if (piVar1 != NULL)
+    {
+        ((void (__stdcall *)(int *))*(int *)(*piVar1 + 8))(piVar1);
+        *param_1 = 0;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x4228c0
+void __fastcall FUN_4228c0(int *param_1)
+{
+    int *piVar1 = (int *)*param_1;
+    if (piVar1 != NULL)
+    {
+        ((void (__stdcall *)(int *))*(int *)(*piVar1 + 8))(piVar1);
+        *param_1 = 0;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x422910
+void __fastcall FUN_422910(int *param_1)
+{
+    int *piVar1 = (int *)*param_1;
+    if (piVar1 != NULL)
+    {
+        ((void (__stdcall *)(int *))*(int *)(*piVar1 + 8))(piVar1);
+        *param_1 = 0;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x422930
+void __fastcall FUN_422930(int *param_1)
+{
+    if (param_1 != NULL)
+    {
+        DestroyWindow((HWND)*param_1);
+        *param_1 = 0;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x4229e0
+void FUN_4229e0(void)
+{
+    g_5728d4 = 0;
+    int *puVar2 = g_5727d4;
+    int iVar1;
+    for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 - 1)
+    {
+        *puVar2 = 0;
+        puVar2 = puVar2 + 1;
+    }
+}
+
+// FUNCTION: STUNTGP_D3D 0x422ba0
+void __fastcall FUN_422ba0(int *param_1)
+{
+    ((void (__stdcall *)(int *, int))*(int *)(*param_1 + 0x80))(param_1, 0);
+}
+
+// FUNCTION: STUNTGP_D3D 0x422b50
+int __fastcall FUN_422b50(int *param_1)
+{
+    int local[0x1f];
+    int iVar1;
+
+    local[0] = 0x7c;
+    iVar1 = ((int (__stdcall *)(int *, int, int *, int, int))*(int *)(*param_1 + 0x64))(param_1, 0, local, 1, 0);
+    if (iVar1 != 0)
+    {
+        iVar1 = ((int (__stdcall *)(int *, int, int *, int, int))*(int *)(*param_1 + 0x64))(param_1, 0, local, 1, 0);
+        if (iVar1 != 0)
+        {
+            return 0;
+        }
+    }
+    return local[9];
+}
+
+// FUNCTION: STUNTGP_D3D 0x422bb0
+void __fastcall FUN_422bb0(unsigned int param_1, int *param_2, int *param_3)
+{
+    int iVar1;
+    int iVar2;
+    int iVar3;
+    unsigned int uVar4;
+
+    iVar1 = 0;
+    iVar2 = -1;
+    iVar3 = 0;
+    do
+    {
+        uVar4 = param_1 & 1;
+        if (iVar2 < 0 && uVar4 != 0)
+        {
+            iVar2 = iVar3;
+        }
+        if (uVar4 != 0)
+        {
+            iVar1 = iVar1 + 1;
+        }
+        param_1 = param_1 >> 1;
+        iVar3 = iVar3 + 1;
+    } while (iVar3 < 0x10);
+    *param_2 = iVar1;
+    *param_3 = iVar2;
 }

@@ -47,7 +47,7 @@ DWORD g_61c388 = 0;
 DWORD g_61c35c = 0;
 
 // GLOBAL: STUNTGP_D3D 0x61c36c
-DWORD g_61c36c = 0;
+float g_61c36c = 0.0f;
 
 // GLOBAL: STUNTGP_D3D 0x61c39c
 DWORD g_61c39c = 0;
@@ -91,3 +91,331 @@ int g_DD_DISPLAYRESDEPTH = 0;
 
 // GLOBAL: STUNTGP_D3D 0x5728d8
 int g_005728d8_dd = 0;
+
+// GLOBAL: STUNTGP_D3D 0x48491c
+char g_GraphicsDirectory[256] = "D:\\Game\\Graphics24\\";
+
+// GLOBAL: STUNTGP_D3D 0x484a1c
+char g_SoundDirectory[128] = "D:\\Game\\Sound";
+
+// GLOBAL: STUNTGP_D3D 0x589624
+char *g_589624 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x61b640
+char g_61b640[128];
+
+// GLOBAL: STUNTGP_D3D 0x589604
+char g_589604[128];
+
+// GLOBAL: STUNTGP_D3D 0x60f018
+int g_60f018 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60f2a0
+int g_60f2a0 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60f2a4
+int g_60f2a4 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60f2a8
+int g_60f2a8 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60f2ac
+int g_60f2ac = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60dfa0
+int g_60dfa0 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x489790
+int g_489790 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x489794
+int g_489794 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x489798
+int g_489798 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x48979c
+int g_48979c = 0;
+
+// GLOBAL: STUNTGP_D3D 0x62e0f8
+int g_62e0f8 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x62e0f0
+int g_62e0f0 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x62e0a8
+int g_62e0a8 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d734
+int g_60d734 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d738
+int g_60d738 = 0;
+
+
+// GLOBAL: STUNTGP_D3D 0x4722d0
+void *g_4722d0 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x498248
+int g_498248[0x1d3 * 4];
+
+// GLOBAL: STUNTGP_D3D 0x498230
+int g_498230 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x498234
+int g_498234 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x498238
+int g_498238 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x612be8
+int g_612be8 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x636448
+int *g_636448 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x46e204
+const float g_46e204 = 27777.77734375f;
+
+// GLOBAL: STUNTGP_D3D 0x482678
+const float g_482678 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x48267c
+const float g_48267c = -0.27250000834465027f;
+
+// GLOBAL: STUNTGP_D3D 0x482680
+const float g_482680 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x48266c
+const float g_48266c = 1.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1e4
+const float g_46e1e4 = 255.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e280
+const float g_46e280 = 0.02f;
+
+// GLOBAL: STUNTGP_D3D 0x46e264
+const float g_46e264 = 1.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e574
+const float g_46e574 = -0.15f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1d0
+const float g_46e1d0 = 240.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1d4
+const float g_46e1d4 = 320.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1d8
+const float g_46e1d8 = 0.5f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1dc
+const float g_46e1dc = 7.5f;
+
+// GLOBAL: STUNTGP_D3D 0x474290
+int g_474290[0x18];
+
+// GLOBAL: STUNTGP_D3D 0x4d5bb8
+int *g_4d5bb8 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x636428
+int g_636428 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x5727d4
+int g_5727d4[0x40];
+
+// GLOBAL: STUNTGP_D3D 0x5728d4
+int g_5728d4 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x496990
+int g_496990[0x4e0];
+
+// GLOBAL: STUNTGP_D3D 0x497d10
+int g_497d10 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x497d14
+int g_497d14 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x497d18
+int g_497d18 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x4722d8
+int g_4722d8[0x400];
+
+// GLOBAL: STUNTGP_D3D 0x499f90
+int g_499f90 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x499f94
+int g_499f94 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x624478
+void *g_624478 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x6244a4
+int g_6244a4 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60f010
+float g_60f010 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x612d10
+int g_612d10 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x612d14
+void *g_612d14[64];
+
+// GLOBAL: STUNTGP_D3D 0x46e1e8
+const float g_46e1e8 = 360.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e1ec
+const float g_46e1ec = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e220
+const float g_46e220 = 10.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e22c
+const float g_46e22c = 500.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e230
+const float g_46e230 = 0.1f;
+
+// GLOBAL: STUNTGP_D3D 0x46e234
+const float g_46e234 = 0.95f;
+
+// GLOBAL: STUNTGP_D3D 0x46e248
+const float g_46e248 = 10000.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e24c
+const float g_46e24c = 0.25f;
+
+// GLOBAL: STUNTGP_D3D 0x46e254
+const float g_46e254 = 30.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e258
+const float g_46e258 = 0.125f;
+
+// GLOBAL: STUNTGP_D3D 0x46e290
+const float g_46e290 = 5000.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e294
+const float g_46e294 = 0.01f;
+
+// GLOBAL: STUNTGP_D3D 0x46e298
+const float g_46e298 = 5.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e2ac
+const float g_46e2ac = 2500.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e2b0
+const float g_46e2b0 = 600.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e2b4
+const float g_46e2b4 = 0.41666666f;
+
+// GLOBAL: STUNTGP_D3D 0x46e2b8
+const float g_46e2b8 = 8.333333f;
+
+// GLOBAL: STUNTGP_D3D 0x46e25c
+const float g_46e25c = 2.75f;
+
+// GLOBAL: STUNTGP_D3D 0x46e260
+const float g_46e260 = 2.5e-05f;
+
+// GLOBAL: STUNTGP_D3D 0x46e29c
+const float g_46e29c = 6.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e2a0
+const float g_46e2a0 = 1.25f;
+
+// GLOBAL: STUNTGP_D3D 0x46e310
+const float g_46e310 = 0.00013333333f;
+
+// GLOBAL: STUNTGP_D3D 0x46e314
+const float g_46e314 = 7500.0f;
+
+// GLOBAL: STUNTGP_D3D 0x46e348
+const float g_46e348 = -1.0f;
+
+// GLOBAL: STUNTGP_D3D 0x612d18
+void *g_612d18[64];
+
+// GLOBAL: STUNTGP_D3D 0x60f2fc
+float g_60f2fc = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f2f8
+float g_60f2f8 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f2f4
+float g_60f2f4 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f308
+float g_60f308 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f30c
+float g_60f30c = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f310
+float g_60f310 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f314
+float g_60f314 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f318
+float g_60f318 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f31c
+float g_60f31c = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f320
+float g_60f320 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x60f324
+float g_60f324 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f20
+float g_497f20 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f24
+float g_497f24 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f28
+float g_497f28 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f70
+float g_497f70 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f74
+float g_497f74 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f78
+float g_497f78 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f80
+float g_497f80 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x497f84
+float g_497f84 = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x576be0
+int g_576be0 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d754
+int g_60d754 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d758
+int g_60d758 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d75c
+int g_60d75c = 0;
+
+// GLOBAL: STUNTGP_D3D 0x60d760
+int g_60d760 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x49a1f8
+char g_49a1f8[0x7724 * 6];
+
+// GLOBAL: STUNTGP_D3D 0x46e238
+const double g_46e238 = 93206.75555555556;
+
+// GLOBAL: STUNTGP_D3D 0x46e240
+const double g_46e240 = -93206.75555555556;

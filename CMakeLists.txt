@@ -116,6 +116,9 @@ endif()
 
 if(STUNTGP_BUILD_D3D)
   message(STATUS "Added StuntGP_D3D.exe")
+  # One .cpp per decompiled function in GameEngine/funcs/ (no CMakeLists edit needed).
+  file(GLOB STUNTGP_GAME_FUNC_SOURCES CONFIGURE_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/STUNTGP_D3D/GameEngine/funcs/*.cpp")
   add_executable(StuntGP_D3D WIN32
   # TODO
     STUNTGP_D3D/main.cpp
@@ -128,6 +131,7 @@ if(STUNTGP_BUILD_D3D)
     STUNTGP_D3D/GameEngine/Engine_LevelScript.cpp
     STUNTGP_D3D/GameEngine/Engine_Memory.cpp
     STUNTGP_D3D/GameEngine/io_wad.cpp
+    ${STUNTGP_GAME_FUNC_SOURCES}
   )
   reccmp_add_target(StuntGP_D3D ID STUNTGP_D3D)
 
