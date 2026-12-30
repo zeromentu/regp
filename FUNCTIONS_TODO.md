@@ -799,6 +799,7 @@ Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 15
 | 0x42e800 | FUN_0042e800 | pendente |  |  |  |  |
 | 0x42e820 | FUN_0042e820 | pendente |  |  |  |  |
 | 0x42e870 | FUN_0042e870 | pendente |  |  |  |  |
+| 0x42e8d0 | FUN_0042e8d0 | pendente |  |  |  | Chamada por 0x4623c0 |
 | 0x42eaa0 | thunk_FUN_0042ea00 | pendente |  |  |  |  |
 | 0x42eb00 | FUN_0042eb00 | pendente |  |  |  |  |
 | 0x42eb70 | FUN_0042eb70 | pendente |  |  |  |  |
