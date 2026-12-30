@@ -380,7 +380,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x4169e0 | FUN_004169e0 | pendente |  |  |  |  |
 | 0x416a80 | FUN_00416a80 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x4169e0 (FUN_004169e0) |
 | 0x416ea0 | FUN_00416ea0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | 100.0% |
-| 0x416f30 | FUN_00416f30 | pendente |  |  |  |  |
+| 0x416f30 | FUN_00416f30 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x417130 | FUN_00417130 | pendente |  |  |  |  |
 | 0x4171c0 | FUN_004171c0 | pendente |  |  |  |  |
 | 0x417350 | FUN_00417350 | pendente |  |  |  |  |
