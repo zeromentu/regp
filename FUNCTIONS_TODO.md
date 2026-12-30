@@ -6,7 +6,7 @@ Este ficheiro é apenas o inventário partilhado de funções. As regras de trab
 
 Uma função `bloqueada` continua reservada ao agente indicado. Consulte `AGENTS.md` para gerir dependências.
 
-Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 14 pronta, 3 bloqueada.
+Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 154 pronta, 204 bloqueada.
 
 | Endereço | Função | Estado | Agente | Data início | Data fim | Notas |
 |---|---|---|---|---|---|---|
@@ -426,22 +426,8 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x419960 | FUN_00419960 | pendente |  |  |  |  |
 | 0x419970 | FUN_00419970 | pendente |  |  |  |  |
 | 0x4199a0 | FUN_004199a0 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
-| 0x4199d0 | FUN_004199d0 | em trabalho | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
+| 0x4199d0 | FUN_004199d0 | pendente |  |  |  | Código pré-existente; verificar; 0% |
 | 0x4199f0 | FUN_004199f0 | pendente |  |  |  |  |
-| 0x419a40 | FUN_00419a40 | em trabalho | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
-| 0x419a60 | FUN_00419a60 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x4199d0 (FUN_004199d0), 0x419a40 (FUN_00419a40), 0x41aac0 (FUN_0041aac0) |
-| 0x419b30 | FUN_00419b30 | pendente |  |  |  |  |
-| 0x419b80 | FUN_00419b80 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x40f5b0 (FUN_0040f5b0) |
-| 0x419e30 | FUN_00419e30 | pendente |  |  |  |  |
-| 0x419e90 | FUN_00419e90 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x414ac0 (FUN_00414ac0) |
-| 0x419ec0 | FUN_00419ec0 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x412470 (FUN_00412470; agente: agent-4d20784ca28d43eba01fa673fcc02bbc) |
-| 0x419ee0 | FUN_00419ee0 | pendente |  |  |  |  |
-| 0x41a000 | FUN_0041a000 | pendente |  |  |  |  |
-| 0x41a230 | FUN_0041a230 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x44f790 (FUN_0044f790) |
-| 0x41a330 | FUN_0041a330 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
-| 0x41a370 | FUN_0041a370 | pendente |  |  |  |  |
-| 0x41a3c0 | FUN_0041a3c0 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
-| 0x41a430 | FUN_0041a430 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x41a4c0 | FUN_0041a4c0 | pendente |  |  |  |  |
 | 0x41a570 | FUN_0041a570 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x41a6a0 | FUN_0041a6a0 | pendente |  |  |  |  |
@@ -727,6 +713,19 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x42ad30 | FUN_0042ad30 | pendente |  |  |  |  |
 | 0x42ad70 | FUN_0042ad70 | pendente |  |  |  |  |
 | 0x42add0 | FUN_0042add0 | pendente |  |  |  |  |
+| 0x419a60 | FUN_00419a60 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x4199d0 (FUN_004199d0), 0x419a40 (FUN_00419a40), 0x41aac0 (FUN_0041aac0) |
+| 0x419b30 | FUN_00419b30 | pendente |  |  |  |  |
+| 0x419b80 | FUN_00419b80 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x40f5b0 (FUN_0040f5b0) |
+| 0x419e30 | FUN_00419e30 | pendente |  |  |  |  |
+| 0x419e90 | FUN_00419e90 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x414ac0 (FUN_00414ac0) |
+| 0x419ec0 | FUN_00419ec0 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x412470 (FUN_00412470; agente: agent-4d20784ca28d43eba01fa673fcc02bbc) |
+| 0x419ee0 | FUN_00419ee0 | pendente |  |  |  |  |
+| 0x41a000 | FUN_0041a000 | pendente |  |  |  |  |
+| 0x41a230 | FUN_0041a230 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x44f790 (FUN_0044f790) |
+| 0x41a330 | FUN_0041a330 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x41a370 | FUN_0041a370 | pendente |  |  |  |  |
+| 0x41a3c0 | FUN_0041a3c0 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x41a430 | FUN_0041a430 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x42af30 | FUN_0042af30 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x428040 (FUN_00428040) |
 | 0x42af90 | FUN_0042af90 | pendente |  |  |  |  |
 | 0x42b040 | FUN_0042b040 | pendente |  |  |  |  |
