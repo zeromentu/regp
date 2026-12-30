@@ -1799,6 +1799,7 @@ Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 15
 | 0x4627b6 | DirectSoundEnumerateA | pendente |  |  |  |  |
 | 0x4627bc | FUN_004627bc | pendente |  |  |  |  |
 | 0x4627d4 | FUN_004627d4 | pendente |  |  |  |  |
+| 0x46280c | FUN_0046280c | pendente |  |  |  | Chamada por 0x4623c0 |
 | 0x462860 | __ftol | pendente |  |  |  |  |
 | 0x46291a | FUN_0046291a | concluida | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_0046291a.cpp; 98.7% |
 | 0x462950 | FUN_00462950 | pendente |  |  |  |  |
