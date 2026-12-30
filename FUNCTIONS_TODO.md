@@ -748,7 +748,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x42b900 | FUN_0042b900 | pendente |  |  |  |  |
 | 0x42b9a0 | FUN_0042b9a0 | pendente |  |  |  |  |
 | 0x42ba00 | FUN_0042ba00 | pendente |  |  |  |  |
-| 0x42ba90 | FUN_0042ba90 | pendente |  |  |  |  |
+| 0x42ba90 | FUN_0042ba90 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x42bb70 | FUN_0042bb70 | pendente |  |  |  |  |
 | 0x42bc00 | FUN_0042bc00 | pendente |  |  |  |  |
 | 0x42bc30 | FUN_0042bc30 | pendente |  |  |  |  |
