@@ -1793,7 +1793,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x462440 | FUN_00462440 | pendente |  |  |  |  |
 | 0x4624b0 | FUN_004624b0 | pendente |  |  |  |  |
 | 0x462798 | DirectInputCreateA | pendente |  |  |  |  |
-| 0x4627a4 | DirectDrawCreate | pendente |  |  |  |  |
+| 0x4627a4 | DirectDrawCreate | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x4627aa | DirectDrawEnumerateExA | pendente |  |  |  |  |
 | 0x4627b0 | DirectSoundCreate | pendente |  |  |  |  |
 | 0x4627b6 | DirectSoundEnumerateA | pendente |  |  |  |  |
