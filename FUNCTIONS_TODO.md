@@ -1865,7 +1865,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x465205 | __ctrandisp1 | pendente |  |  |  |  |
 | 0x465231 | __fload | pendente |  |  |  |  |
 | 0x465270 | __trandisp1 | pendente |  |  |  |  |
-| 0x4652d7 | __trandisp2 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x4652d7 | __trandisp2 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x465270 (__trandisp1) |
 | 0x465368 | FUN_00465368 | pendente |  |  |  |  |
 | 0x465440 | FUN_00465440 | pendente |  |  |  |  |
 | 0x465c31 | FUN_00465c31 | pendente |  |  |  |  |
