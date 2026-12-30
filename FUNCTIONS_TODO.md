@@ -1472,7 +1472,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x450510 | FUN_00450510 | pendente |  |  |  |  |
 | 0x450760 | FUN_00450760 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x439450 (FUN_00439450) |
 | 0x4507e0 | FUN_004507e0 | pendente |  |  |  |  |
-| 0x450880 | FUN_00450880 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x450880 | FUN_00450880 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x43d470 (FUN_0043d470) |
 | 0x450930 | FUN_00450930 | pendente |  |  |  |  |
 | 0x450ac0 | FUN_00450ac0 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x43d7b0 (FUN_0043d7b0) |
 | 0x450b00 | FUN_00450b00 | pendente |  |  |  |  |
