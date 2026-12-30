@@ -1000,7 +1000,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x438370 | FUN_00438370 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x438500 (FUN_00438500) |
 | 0x438500 | FUN_00438500 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x438550 (FUN_00438550), 0x438590 (FUN_00438590) |
 | 0x438550 | FUN_00438550 | em trabalho | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
-| 0x438590 | FUN_00438590 | em trabalho | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
+| 0x438590 | FUN_00438590 | pronta | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
 | 0x4385d0 | FUN_004385d0 | pendente |  |  |  |  |
 | 0x438710 | FUN_00438710 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x438740 (FUN_00438740) |
 | 0x438740 | FUN_00438740 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x438370 (FUN_00438370), 0x441320 (FUN_00441320) |
