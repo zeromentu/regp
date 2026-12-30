@@ -330,7 +330,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x413e10 | FUN_00413e10 | pendente |  |  |  |  |
 | 0x413e60 | FUN_00413e60 | pendente |  |  |  |  |
 | 0x414130 | FUN_00414130 | pendente |  |  |  |  |
-| 0x414350 | FUN_00414350 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x414350 | FUN_00414350 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x4138a0 (FUN_004138a0) |
 | 0x414370 | FUN_00414370 | pendente |  |  |  |  |
 | 0x4143e0 | FUN_004143e0 | concluida | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_004143e0.cpp; 98.7% |
 | 0x414420 | FUN_00414420 | concluida | agent-641235aa47864876945ebdce0952fbe4 | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/funcs/FUN_00414420.cpp; 98.7% |
