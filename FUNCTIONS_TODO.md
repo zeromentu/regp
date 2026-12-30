@@ -1779,7 +1779,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x461b70 | FUN_00461b70 | pendente |  |  |  |  |
 | 0x461c40 | FUN_00461c40 | pendente |  |  |  |  |
 | 0x461cf0 | FUN_00461cf0 | pendente |  |  |  |  |
-| 0x461e00 | FUN_00461e00 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x461e00 | FUN_00461e00 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x461b70 (FUN_00461b70) |
 | 0x461f50 | FUN_00461f50 | pendente |  |  |  |  |
 | 0x462030 | FUN_00462030 | pendente |  |  |  |  |
 | 0x462090 | FUN_00462090 | pendente |  |  |  |  |
