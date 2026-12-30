@@ -288,7 +288,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x411950 | FUN_00411950 | pendente |  |  |  |  |
 | 0x411c10 | FUN_00411c10 | pendente |  |  |  |  |
 | 0x411da0 | FUN_00411da0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | 48.78% |
-| 0x411de0 | FUN_00411de0 | pendente |  |  |  |  |
+| 0x411de0 | FUN_00411de0 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x411f10 | FUN_00411f10 | pendente |  |  |  |  |
 | 0x411fa0 | FUN_00411fa0 | pendente |  |  |  |  |
 | 0x412040 | FUN_00412040 | pendente |  |  |  |  |
