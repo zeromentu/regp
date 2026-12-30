@@ -575,7 +575,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x422910 | FUN_00422910 | concluida | Buffy | 2026-12-29 | 2026-12-29 | windowInit.cpp; 100% |
 | 0x422930 | FUN_00422930 | concluida | Buffy | 2026-12-29 | 2026-12-29 | windowInit.cpp; 100% |
 | 0x4229e0 | FUN_004229e0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | windowInit.cpp; 100% |
-| 0x422a20 | FUN_00422a20 | pendente |  |  |  |  |
+| 0x422a20 | FUN_00422a20 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x422a60 | FUN_00422a60 | pendente |  |  |  |  |
 | 0x422b50 | FUN_00422b50 | concluida | Buffy | 2026-12-29 | 2026-12-29 | 100.0% |
 | 0x422ba0 | FUN_00422ba0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | windowInit.cpp; 100% |
