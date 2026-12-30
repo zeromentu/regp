@@ -1915,7 +1915,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x4681b6 | FUN_004681b6 | pendente |  |  |  |  |
 | 0x4682cb | FUN_004682cb | pendente |  |  |  |  |
 | 0x468340 | __allmul | pendente |  |  |  |  |
-| 0x468374 | FUN_00468374 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x468374 | FUN_00468374 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x469b0a (FUN_00469b0a) |
 | 0x468436 | FUN_00468436 | pendente |  |  |  |  |
 | 0x468e5b | FUN_00468e5b | pendente |  |  |  |  |
 | 0x468e92 | FUN_00468e92 | pendente |  |  |  |  |
