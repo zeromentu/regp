@@ -1792,7 +1792,7 @@ Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 15
 | 0x462270 | FUN_00462270 | pendente |  |  |  |  |
 | 0x462280 | FUN_00462280 | pendente |  |  |  |  |
 | 0x4622c0 | FUN_004622c0 | pendente |  |  |  |  |
-| 0x4623c0 | FUN_004623c0 | em trabalho | agent-b9794362fb8c48de8e6944e25f26e69b | 2026-12-30 |  |  |
+| 0x4623c0 | FUN_004623c0 | bloqueada | agent-b9794362fb8c48de8e6944e25f26e69b | 2026-12-30 |  | Bloqueada por: 0x44b3b0 (FUN_0044b3b0), 0x46280c (FUN_0046280c), 0x4234d0 (FUN_004234d0), 0x42e8d0 (FUN_0042e8d0), 0x44b260 (FUN_0044b260), 0x4622c0 (FUN_004622c0), 0x42e980 (FUN_0042e980) |
 | 0x462440 | FUN_00462440 | pendente |  |  |  |  |
 | 0x4624b0 | FUN_004624b0 | pendente |  |  |  |  |
 | 0x462798 | DirectInputCreateA | pendente |  |  |  |  |
