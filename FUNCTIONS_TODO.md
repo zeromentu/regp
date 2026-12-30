@@ -959,7 +959,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x437040 | FUN_00437040 | pendente |  |  |  |  |
 | 0x437050 | FUN_00437050 | bloqueada | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  | Bloqueada por: 0x437090 (FUN_00437090) |
 | 0x437060 | FUN_00437060 | pendente |  |  |  |  |
-| 0x437090 | FUN_00437090 | em trabalho | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
+| 0x437090 | FUN_00437090 | pronta | agent-7553c497cbf14d92ab9b00858859a69d | 2026-12-30 |  |  |
 | 0x437100 | FUN_00437100 | pendente |  |  |  |  |
 | 0x437130 | FUN_00437130 | pendente |  |  |  |  |
 | 0x4371c0 | FUN_004371c0 | pendente |  |  |  |  |
