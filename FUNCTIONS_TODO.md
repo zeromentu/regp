@@ -200,7 +200,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x40d280 | FUN_0040d280 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  | 0.00% |
 | 0x40d300 | FUN_0040d300 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  | Game.cpp; 80.00% |
 | 0x40d380 | FUN_0040d380 | pronta | agent-9638c29bb51c491fb03fc065ed31b7b8 | 2026-12-29 |  | Game.cpp; 85.71% |
-| 0x40d410 | FUN_0040d410 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x40d410 | FUN_0040d410 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x4436e0 (FUN_004436e0) |
 | 0x40d430 | FUN_0040d430 | pendente |  |  |  |  |
 | 0x40d500 | FUN_0040d500 | pendente |  |  |  |  |
 | 0x40d650 | FUN_0040d650 | pendente |  |  |  |  |
