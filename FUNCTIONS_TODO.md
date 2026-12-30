@@ -1858,7 +1858,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x464f3b | FUN_00464f3b | pendente |  |  |  |  |
 | 0x464f60 | FUN_00464f60 | pendente |  |  |  |  |
 | 0x465020 | __cintrindisp2 | pendente |  |  |  |  |
-| 0x46505e | __cintrindisp1 | pendente |  |  |  |  |
+| 0x46505e | __cintrindisp1 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x465094 | __ctrandisp2 | pendente |  |  |  |  |
 | 0x4650ce | FUN_004650ce | pendente |  |  |  |  |
 | 0x4650d5 | FUN_004650d5 | pendente |  |  |  |  |
