@@ -1507,7 +1507,7 @@ Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 15
 | 0x452b30 | FUN_00452b30 | pendente |  |  |  |  |
 | 0x452c00 | FUN_00452c00 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x43c860 (FUN_0043c860) |
 | 0x452d50 | FUN_00452d50 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x43d4c0 (FUN_0043d4c0) |
-| 0x452d70 | FUN_00452d70 | em trabalho | agent-b9794362fb8c48de8e6944e25f26e69b | 2026-12-30 |  |  |
+| 0x452d70 | FUN_00452d70 | bloqueada | agent-b9794362fb8c48de8e6944e25f26e69b | 2026-12-30 |  | Bloqueada por: 0x440c40 (FUN_00440c40; agente: agent-4d20784ca28d43eba01fa673fcc02bbc) |
 | 0x452d90 | FUN_00452d90 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x43d810 (FUN_0043d810) |
 | 0x452fc0 | FUN_00452fc0 | pendente |  |  |  |  |
 | 0x4530b0 | FUN_004530b0 | pendente |  |  |  |  |
