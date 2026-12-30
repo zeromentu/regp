@@ -1992,7 +1992,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x46ce2d | FUN_0046ce2d | pendente |  |  |  |  |
 | 0x46d195 | FUN_0046d195 | pendente |  |  |  |  |
 | 0x46d2db | FUN_0046d2db | pendente |  |  |  |  |
-| 0x46d4fb | FUN_0046d4fb | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x46d4fb | FUN_0046d4fb | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x46d2db (FUN_0046d2db) |
 | 0x46d580 | FUN_0046d580 | pendente |  |  |  |  |
 | 0x46d5af | __mbsnbicoll | pendente |  |  |  |  |
 | 0x46d5ee | FUN_0046d5ee | pendente |  |  |  |  |
