@@ -1788,7 +1788,7 @@ Resumo (2026-12-30): 1550 pendentes, 0 em trabalho, 88 concluidas, 1 parcial, 15
 | 0x462270 | FUN_00462270 | pendente |  |  |  |  |
 | 0x462280 | FUN_00462280 | pendente |  |  |  |  |
 | 0x4622c0 | FUN_004622c0 | pendente |  |  |  |  |
-| 0x4623c0 | FUN_004623c0 | pendente |  |  |  |  |
+| 0x4623c0 | FUN_004623c0 | em trabalho | agent-b9794362fb8c48de8e6944e25f26e69b | 2026-12-30 |  |  |
 | 0x462440 | FUN_00462440 | pendente |  |  |  |  |
 | 0x4624b0 | FUN_004624b0 | pendente |  |  |  |  |
 | 0x462798 | DirectInputCreateA | pendente |  |  |  |  |
