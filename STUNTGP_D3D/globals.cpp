@@ -557,3 +557,303 @@ int DAT_00497d10;
 int DAT_0048a5d8;
 // GLOBAL: STUNTGP_D3D 0x4945d8 (PTR_DAT_004945d8)
 void *PTR_DAT_004945d8;
+
+// GLOBAL: STUNTGP_D3D 0x46e31c
+const float g_46e31c = 0.8f;
+// GLOBAL: STUNTGP_D3D 0x46e320
+const float g_46e320 = -5.0f;
+
+// ===== DAT_ aliases for Ghidra-decompiled functions =====
+// These symbols are referenced by decompiled functions with different types
+// across TUs. We define the most common type here; pointer/array variants
+// are handled via extern declarations in each TU.
+
+// ===== DAT_ aliases for Ghidra-decompiled functions =====
+// These symbols are referenced by decompiled functions with different types
+// across TUs. We define the most common type here; pointer/array variants
+// are handled via separate definitions in zz_tmp_stubs.cpp (different TU).
+// MSVC C++ name-mangles variables with their type encoded, so each type
+// variant needs its own definition in a separate translation unit.
+
+// GLOBAL: STUNTGP_D3D 0x4d5bb8 — primary int def; int* and uint* in zz_tmp_stubs.cpp
+int DAT_004d5bb8;
+
+// GLOBAL: STUNTGP_D3D 0x49a1f8
+int DAT_0049a1f8;
+
+// GLOBAL: STUNTGP_D3D 0x576b80 — primary int def; float variant in zz_tmp_stubs.cpp
+int DAT_00576b80;
+
+// GLOBAL: STUNTGP_D3D 0x61c510 — primary int def; float* variant in zz_tmp_stubs.cpp
+float *DAT_0061c510;
+
+// GLOBAL: STUNTGP_D3D 0x61c520
+float **DAT_0061c520;
+
+// GLOBAL: STUNTGP_D3D 0x624488 — primary int def; int* variant in zz_tmp_stubs.cpp
+// GLOBAL: STUNTGP_D3D 0x624488
+int *DAT_00624488;
+
+// GLOBAL: STUNTGP_D3D 0x61b740 — primary int def; int* variant in zz_tmp_stubs.cpp
+int *DAT_0061b740;
+
+// GLOBAL: STUNTGP_D3D 0x60d644 — primary int def; uint variant in zz_tmp_stubs.cpp
+unsigned int DAT_0060d644;
+
+// GLOBAL: STUNTGP_D3D 0x60f03c — primary int def; uint variant in zz_tmp_stubs.cpp
+unsigned int DAT_0060f03c;
+
+// GLOBAL: STUNTGP_D3D 0x636534 — primary int def; uint variant in zz_tmp_stubs.cpp
+int DAT_00636534;
+
+// GLOBAL: STUNTGP_D3D 0x637bc0 — primary int def; uint variant in zz_tmp_stubs.cpp
+int DAT_00637bc0;
+
+// GLOBAL: STUNTGP_D3D 0x624484
+int DAT_00624484;
+
+// ===== Additional global variables for Ghidra decompiled functions =====
+// These are defined as int (most common type). TUs that use different types
+// (pointer, float, etc.) will need separate handling if build fails.
+
+// chars
+char DAT_005df568;
+unsigned char DAT_00577660;
+unsigned char DAT_005da374;
+unsigned char DAT_005df683;
+unsigned char DAT_005df8db;
+unsigned char DAT_005dfbff;
+unsigned char DAT_005e0f8b;
+unsigned char DAT_005e12c3;
+unsigned char DAT_005e1313;
+unsigned char DAT_005e1363;
+unsigned char DAT_005fd258;
+unsigned char DAT_0062e120;
+
+// shorts
+unsigned short DAT_00498164;
+unsigned short DAT_004d5cc0;
+
+// ints (additional, not already defined above)
+int DAT_00477c30;
+int DAT_004798bc;
+int DAT_004959dc;
+int DAT_00495d20;
+int DAT_00495da0;
+int DAT_0049c8a8;
+int DAT_004b0764;
+int DAT_004d5cb8;
+int DAT_005096c0;
+int DAT_005096dc;
+int DAT_00570ac0;
+int DAT_00570ac4;
+int DAT_005727d4;
+int DAT_005728d4;
+int DAT_0057661c;
+int DAT_00576b84;
+int DAT_00577654;
+int DAT_00589e08;
+int DAT_0058c540;
+int DAT_0058c544;
+int DAT_0058c548;
+int DAT_0058d810;
+int DAT_005d91b4;
+int DAT_005d91cc;
+int DAT_005d91d0;
+int DAT_005d91d8;
+int DAT_005da2e8;
+int DAT_005da370;
+int DAT_005df514;
+int DAT_005e379c;
+int DAT_005e39d8;
+int DAT_005f9440;
+int DAT_005ff2d8;
+int DAT_005ff2dc;
+int DAT_005ff8c0;
+int DAT_00605cc8;
+int DAT_006087a0;
+int DAT_0060d628;
+int DAT_0060d638;
+int DAT_0060d648;
+int DAT_0060d658;
+int DAT_0060d668;
+int DAT_0060d78c;
+int DAT_0060d794;
+int DAT_0060f02c;
+int DAT_0060f034;
+int DAT_0060f038;
+int DAT_0060f040;
+int DAT_0060f048;
+int DAT_0060f04c;
+int DAT_0060f050;
+int DAT_0060f284;
+int DAT_0060f2b4;
+int DAT_0061294c;
+int DAT_00612cfc;
+int DAT_0061c508;
+int DAT_0061c518;
+int DAT_0061c51c;
+int DAT_0061c524;
+int DAT_0061c528;
+int DAT_0061c530;
+int DAT_0061c5f4;
+int DAT_0061c5f8;
+int DAT_0061c5fc;
+int DAT_0061c600;
+int DAT_0061c7cc;
+int DAT_006227d0;
+int DAT_006243c0;
+int DAT_006243c4;
+int DAT_006243c8;
+int DAT_006243cc;
+int DAT_006243d0;
+int DAT_006243d8;
+int DAT_006243dc;
+int DAT_00624464;
+int DAT_00624468;
+int DAT_0062446c;
+int DAT_00624470;
+int DAT_00624474;
+int DAT_0062447c;
+int DAT_00624480;
+int DAT_00624494;
+int DAT_00624498;
+int DAT_0062449c;
+int DAT_006244a0;
+int DAT_006244c8;
+int DAT_006244cc;
+int DAT_006244d0;
+int DAT_006244d4;
+int DAT_006244d8;
+int DAT_006244dc;
+int DAT_006244e4;
+int DAT_0062d3a4;
+int DAT_0062d3b4;
+int DAT_0062d580;
+int DAT_0062df08;
+int DAT_0062df0c;
+int DAT_0062df18;
+int DAT_0062df1c;
+int DAT_0062df20;
+int DAT_0062df30;
+int DAT_0062df38;
+int DAT_0062df50;
+int DAT_0062df54;
+int DAT_0062e06c;
+int DAT_0062e088;
+int DAT_0062e08c;
+int DAT_0062e0ac;
+int DAT_0062f5b0;
+int DAT_0062f5b4;
+int DAT_00636840;
+int DAT_00636848;
+int DAT_00637ac0;
+
+// _DAT prefixed globals
+float _DAT_00592018;
+float _DAT_0059201c;
+float _DAT_00592020;
+float _DAT_00592050;
+float _DAT_00592070;
+float _DAT_0060f2dc;
+float _DAT_0061c3fc;
+float _DAT_0061c410;
+float _DAT_0061c420;
+float _DAT_0061c428;
+float _DAT_0061c42c;
+float _DAT_0061c430;
+float _DAT_0061c438;
+float _DAT_0061c43c;
+float _DAT_0061c440;
+float _DAT_0061c448;
+float _DAT_0061c44c;
+float _DAT_0061c450;
+float _DAT_0061c458;
+float _DAT_0061c45c;
+float _DAT_0061c460;
+float _DAT_0061c594;
+float _DAT_0061c598;
+float _DAT_0061c59c;
+float _DAT_0061c5a4;
+float _DAT_0061c5a8;
+float _DAT_0061c5ac;
+float _DAT_0061c5b4;
+float _DAT_0061c5b8;
+float _DAT_0061c5bc;
+float _DAT_0061c5c4;
+float _DAT_0061c5c8;
+float _DAT_0061c5cc;
+float _DAT_00624990;
+float _DAT_00624994;
+int _DAT_00592068;
+int _DAT_0059206c;
+int _DAT_005da360;
+int _DAT_005da364;
+int _DAT_005da368;
+int _DAT_005da36c;
+int _DAT_006243d4;
+int _DAT_006244e0;
+int _DAT_0062df14;
+int _DAT_0062df24;
+int _DAT_0062df28;
+int _DAT_0062df2c;
+int _DAT_0062df34;
+int _DAT_0062df3c;
+int _DAT_0062df40;
+int _DAT_0062e084;
+int _DAT_0062e090;
+int _DAT_0062e098;
+int _DAT_0062e09c;
+int _DAT_0062e0a0;
+int _DAT_00636530;
+unsigned int _DAT_00636818;
+
+// floats
+float DAT_00482670;
+float DAT_00576b94;
+float DAT_00576b98;
+float DAT_00576b9c;
+float DAT_00576ba0;
+float DAT_00577650;
+float DAT_00577664;
+float DAT_00592030;
+float DAT_00592034;
+float DAT_00592038;
+float DAT_00592040;
+float DAT_00592044;
+float DAT_00592048;
+float DAT_0060f2d4;
+float DAT_0061c3e8;
+
+// unsigned ints
+unsigned int DAT_00495fe8;
+unsigned int DAT_0049bda0;
+unsigned int DAT_0049d484;
+unsigned int DAT_004a1460;
+unsigned int DAT_005ff2e0;
+unsigned int DAT_00608d88;
+unsigned int DAT_0060d654;
+unsigned int DAT_0062ea18;
+unsigned int DAT_0063681c;
+
+// pointers
+int *DAT_005da1c4;
+int *DAT_005da1dc;
+int *DAT_005e3c0c;
+int *DAT_0060d63c;
+int *DAT_0060d640;
+int *DAT_0061c358;
+int *DAT_006227cc;
+int *DAT_0062e0b0;
+int *DAT_0062e118;
+int *PTR_s_DUMMY_00482c08;
+unsigned int *DAT_005df194;
+unsigned int *DAT_005df2d4;
+float *DAT_00498160;
+
+// char pointers / strings
+char *DAT_0048489c;
+char *PTR_DAT_00482c44;
+char *PTR_s_DUMMY_00482c0c;
+char *s__s__s_004794e0;
+char *s_L_CAR_d_TYRE_0047783c;

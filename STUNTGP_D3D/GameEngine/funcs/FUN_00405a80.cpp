@@ -1,29 +1,33 @@
 #include "../Game.h"
 #include "funcs.h"
 
+int __fastcall FUN_422620(int param_1, int param_2, int param_3);
+
 // FUNCTION: STUNTGP_D3D 0x405a80
 void FUN_00405a80(void)
 {
     float fVar1;
-    char *pfVar2;
-    char *pfVar3;
+    int *pfVar3;
+    int *pfVar2;
 
-    pfVar2 = (char *)g_4d5bb8;
-    pfVar3 = (char *)&g_49c830;
+    pfVar3 = g_49c830;
+    pfVar2 = g_4d5bb8;
     do {
-        if ((((pfVar2 != (pfVar3 - 0x98e)) &&
-              (*(float *)(pfVar2 + 0x1B58) == 1.4013e-45f)) &&
-            (fVar1 = *(float *)(pfVar2 + 0x2638) - *(float *)pfVar3, 0.0f < fVar1)) && (fVar1 < g_46e314)) {
-            fVar1 = fVar1 * g_46e310 * fVar1 * g_46e310;
-            if (fVar1 < 0.1f) {
-                fVar1 = 0.0f;
+        if (((pfVar2 != (pfVar3 - 0x98e)) &&
+             (pfVar2[0x6ea] == 1)) &&
+            ((fVar1 = *(float *)(pfVar2 + 0x98e) - *(float *)pfVar3, fVar1 > g_46e1ec) &&
+             (fVar1 < g_46e314))) {
+            fVar1 = fVar1 * g_46e310;
+            fVar1 = fVar1 * fVar1;
+            if (fVar1 < g_46e230) {
+                fVar1 = g_46e1ec;
             }
-            fVar1 = (1.0f - fVar1) + *(float *)(pfVar2 + 0x265C);
-            if (1.0f < fVar1) {
-                fVar1 = 1.0f;
+            fVar1 = (g_46e264 - fVar1) + *(float *)(pfVar2 + 0x997);
+            if (fVar1 > g_46e264) {
+                fVar1 = g_46e264;
             }
-            if (*(float *)(pfVar2 + 0x265C) < fVar1) {
-                *(float *)(pfVar2 + 0x265C) = fVar1;
+            if (fVar1 > *(float *)(pfVar2 + 0x997)) {
+                *(float *)(pfVar2 + 0x997) = fVar1;
             }
         }
         pfVar3 = pfVar3 + 0x1dc9;

@@ -36,7 +36,7 @@ void FUN_00401220(void *param_1, undefined4 param_2, uint param_3)
     {
         return;
     }
-    if (*(int *)(g_4d5bb8 + 0x24e0) == 1)
+    if (*(int *)((char *)g_4d5bb8 + 0x24e0) == 1)
     {
         return;
     }
@@ -48,7 +48,7 @@ void FUN_00401220(void *param_1, undefined4 param_2, uint param_3)
     {
         return;
     }
-    *(float *)(g_4d5bb8 + 0x260c) = (float)param_3 + *(float *)(g_4d5bb8 + 0x260c);
+    *(float *)((char *)g_4d5bb8 + 0x260c) = (float)param_3 + *(float *)((char *)g_4d5bb8 + 0x260c);
     iVar3 = FUN_00402590();
     if (iVar3 == 0)
     {
@@ -64,7 +64,7 @@ void FUN_00401220(void *param_1, undefined4 param_2, uint param_3)
     while (iVar3 == 1)
     {
         iVar4 = iVar4 + 1;
-        if (0xf < iVar4)
+        if (iVar4 >= 0x10)
         {
             return;
         }

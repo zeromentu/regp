@@ -232,4 +232,8 @@ extern int DAT_00497d10;
 extern int DAT_0048a5d8;
 // GLOBAL: STUNTGP_D3D 0x4945d8 (PTR_DAT_004945d8)
 extern void *PTR_DAT_004945d8;
+// GLOBAL: STUNTGP_D3D 0x46e31c
+extern const float g_46e31c;
+// GLOBAL: STUNTGP_D3D 0x46e320
+extern const float g_46e320;
 #endif /* GLOBALS_H */

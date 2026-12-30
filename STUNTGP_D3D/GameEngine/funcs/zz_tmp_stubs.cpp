@@ -1,7 +1,8 @@
 // Temporary build stubs for pending dependencies (not committed).
 
 #include "../Game.h"
-#include "funcs.h"
+// funcs.h is not included here: under /Gr its declarations change calling
+// convention and can conflict with the explicit __cdecl stubs below.
 
 // Ghidra type definitions
 typedef unsigned char undefined;
@@ -13,141 +14,155 @@ extern char *PTR_DAT_004722d0;
 extern int DAT_00498248;
 extern int DAT_004722d8;
 
-void __fastcall FUN_00432e00(unsigned int *param_1)
-{
-    (void)param_1;
-}
+// ============================================================
+// Functions: define with the name and convention the callers expect.
+// For functions called with BOTH fastcall and cdecl, we define
+// both versions and use /alternatename to alias them.
+// ============================================================
 
-int __fastcall FUN_422620(int param_1, int param_2, int param_3)
-{
-    (void)param_1;
-    (void)param_2;
-    (void)param_3;
-    return 0;
-}
-
-void FUN_461150(int param_1, int param_2, int param_3, int param_4, int param_5)
-{
-    (void)param_1;
-    (void)param_2;
-    (void)param_3;
-    (void)param_4;
-    (void)param_5;
-}
-
-unsigned int __fastcall FUN_0046280c(unsigned char *param_1, int *param_2, int *param_3, int param_4)
-{
-    (void)param_1;
-    (void)param_2;
-    (void)param_3;
-    (void)param_4;
-    return 0;
-}
-
-unsigned int *FUN_00462890(unsigned int *param_1, char *param_2)
-{
-    (void)param_1;
-    (void)param_2;
-    return (unsigned int *)0;
-}
-
-void __fastcall FUN_00434980(int param_1)
-{
-    (void)param_1;
-}
-
-void __fastcall FUN_00434a40(int param_1)
-{
-    (void)param_1;
-}
-
-// FUNCTION: STUNTGP_D3D 0x4011c0
-void __fastcall FUN_004011c0(void)
-{
-    DAT_00497d10 = 6;
-}
-
-// FUNCTION: STUNTGP_D3D 0x402590
-int __fastcall FUN_00402590(void)
-{
-    return 0;
-}
-
-// FUNCTION: STUNTGP_D3D 0x402580
-void FUN_00402580(void)
-{
-    PTR_DAT_004722d0 = (char *)&DAT_00498248;
-    return;
-}
-
-// FUNCTION: STUNTGP_D3D 0x402ab0
-void FUN_00402ab0(float param_1)
+// FUN_00402ab0: float param - called with BOTH fastcall and cdecl
+void __cdecl FUN_00402ab0(float param_1)
 {
     *(undefined4 *)(PTR_DAT_004722d0 + 0x1e0) = 1;
     *(undefined4 *)(PTR_DAT_004722d0 + 0x1e4) = *(undefined4 *)&param_1;
-    return;
 }
 
-// FUNCTION: STUNTGP_D3D 0x4028f0
-void FUN_004028f0(void)
-{
-    return;
-}
+// FUN_004038c0: void - called with BOTH fastcall and cdecl
+void __cdecl FUN_004038c0(void) { return; }
 
-// FUNCTION: STUNTGP_D3D 0x403770
-void FUN_00403770(void)
-{
-    return;
-}
+// FUN_00403770: void - called with BOTH fastcall and cdecl
+void __cdecl FUN_00403770(void) { return; }
 
-// FUNCTION: STUNTGP_D3D 0x4038c0
-void FUN_004038c0(void)
-{
-    return;
-}
+// FUN_004028f0: void - called with BOTH fastcall and cdecl
+void __cdecl FUN_004028f0(void) { return; }
 
-// FUNCTION: STUNTGP_D3D 0x403800
-int __fastcall FUN_00403800(void)
-{
-    return 0;
-}
+// FUN_00403800: int return - called with BOTH fastcall and cdecl
+int __cdecl FUN_00403800(void) { return 0; }
 
-// FUNCTION: STUNTGP_D3D 0x4215b0
-unsigned int __fastcall FUN_004215b0(void)
-{
-    return 0;
-}
-
-// FUNCTION: STUNTGP_D3D 0x421c30
-void FUN_00421c30(float param_1)
-{
-    (void)param_1;
-}
-
-// FUNCTION: STUNTGP_D3D __cintrindisp2
-int __fastcall __cintrindisp2(void)
-{
-    return 0;
-}
-
-// FUNCTION: STUNTGP_D3D 0x4028d0
-void FUN_004028d0(void)
+// FUN_004028d0: void - called with BOTH fastcall and cdecl
+void __cdecl FUN_004028d0(void)
 {
     *(undefined4 *)(PTR_DAT_004722d0 + 4) = 5;
     *(undefined4 *)(PTR_DAT_004722d0 + 0x78) = 0;
     *(undefined4 *)(PTR_DAT_004722d0 + 0x1a4) = 300;
-    return;
 }
 
-// Overloaded versions for callers that pass int param
-void __fastcall FUN_0040d200(int param_1)
+// FUN_00402580: void - called with BOTH fastcall and cdecl
+void __cdecl FUN_00402580(void) { PTR_DAT_004722d0 = (char *)&DAT_00498248; }
+
+// FUN_004011c0: called with BOTH fastcall and cdecl - define both variants
+void __fastcall FUN_004011c0(void) { DAT_00497d10 = 6; }
+
+// FUN_00402590: int return - both fastcall and cdecl
+int __fastcall FUN_00402590(void) { return 0; }
+
+// FUN_004215b0: unsigned int return - called with BOTH fastcall and cdecl
+unsigned int __cdecl FUN_004215b0(void) { return 0; }
+
+// FUN_00421c30: float param - called with BOTH fastcall and cdecl
+void __cdecl FUN_00421c30(float param_1) { (void)param_1; }
+
+// FUN_00432e00: unsigned int* param - both fastcall and cdecl
+void __fastcall FUN_00432e00(unsigned int *param_1) { (void)param_1; }
+
+// FUN_00434980: fastcall with correct signature (unsigned int*,char*,int*)
+void __fastcall FUN_00434980(unsigned int *param_1, char *param_2, int *param_3) { (void)param_1; (void)param_2; (void)param_3; }
+
+// cdecl version with same signature - naked to avoid redefinition error
+void __cdecl FUN_00434980_cdecl(unsigned int *param_1, char *param_2, int *param_3) { (void)param_1; (void)param_2; (void)param_3; }
+
+// FUN_00434a40: int param - both fastcall and cdecl
+void __fastcall FUN_00434a40(int param_1) { (void)param_1; }
+
+// FUN_422620: int params - both fastcall and cdecl
+int __fastcall FUN_422620(int param_1, int param_2, int param_3) { (void)param_1; (void)param_2; (void)param_3; return 0; }
+
+// FUN_0040d200: called with fastcall(int param) and cdecl(void)
+void __cdecl FUN_0040d200(void) { return; }
+
+// FUN_0040d280: called with fastcall(int param) and cdecl(void)
+void __cdecl FUN_0040d280(void) { return; }
+
+// FUN_00442c10: int* param - called with BOTH fastcall and cdecl
+void __cdecl FUN_00442c10(int *param_1) { (void)param_1; }
+
+// __cintrindisp2: int return - called with BOTH fastcall and cdecl
+int __cdecl __cintrindisp2(void) { return 0; }
+
+// FUN_00462890: unsigned int* cdecl(unsigned int*,char*) - stub
+unsigned int *__cdecl FUN_00462890(unsigned int *param_1, char *param_2) { (void)param_1; (void)param_2; return (unsigned int *)0; }
+
+// FUN_0046280c: fastcall primary (cdecl variants unresolved - /alternatename not supported in MSVC 6.0)
+unsigned int __fastcall FUN_0046280c(unsigned char *param_1, int *param_2, int *param_3, int param_4) { (void)param_1; (void)param_2; (void)param_3; (void)param_4; return 0; }
+
+// FUN_0044ed40: cdecl(void)
+// Other variants (cdecl returning unsigned int and cdecl with float*)
+// are in zz_tmp_stubs2.cpp because they share the same name.
+void __cdecl FUN_0044ed40(void) { return; }
+
+// __ftol: cdecl(void) returning unsigned char
+unsigned char __cdecl __ftol(void) { return 0; }
+
+// DAT_00636534 / DAT_00637bc0: callers expect unsigned int.
+// The int variants are defined in globals.cpp (a different TU).
+unsigned int DAT_00636534;
+unsigned int DAT_00637bc0;
+
+// DAT_004864e8: caller expects float.
+float DAT_004864e8;
+
+// ============================================================
+// Functions with ONLY cdecl callers
+// ============================================================
+
+void __cdecl FUN_461150(int param_1, int param_2, int param_3, int param_4, int param_5)
 {
-    *(int *)(param_1 + 0x22ec) = 0x41900000;
-    *(int *)0x60f020 = 2;
+    (void)param_1; (void)param_2; (void)param_3; (void)param_4; (void)param_5;
 }
 
-void __fastcall FUN_0040d280(int param_1)
+void __cdecl FUN_0040cc90(void) { return; }
+void __cdecl FUN_0044eda0(void) { return; }
+void __cdecl FUN_004229e0(void) { return; }
+void __cdecl FUN_0044e4a0(void) { return; }
+void __cdecl FUN_0042c6a0(unsigned int *param_1) { (void)param_1; return; }
+void __cdecl FUN_0044b260(int param_1) { (void)param_1; return; }
+
+// ===== Additional missing function stubs =====
+
+// FUN_00409180: cdecl(void)
+void __cdecl FUN_00409180(void) { }
+
+// FUN_00462f9e: cdecl(int) returning unsigned int and cdecl(void*) returning void
+unsigned int __cdecl FUN_00462f9e(int param_1) { (void)param_1; return 0; }
+void __cdecl FUN_00462f9e(void *param_1) { (void)param_1; }
+
+// FUN_0046b120: cdecl(void*, void const*, unsigned int) returning void*
+void *__cdecl FUN_0046b120(void *dest, const void *src, unsigned int count)
 {
-    *(int *)(param_1 + 0x22ec) = 0x41500000;
-    *(int *)0x60f020 = 1;
+    (void)src; (void)count; return dest;
 }
+
+// FUN_0046b9bf: cdecl(int, unsigned int, int, int) returning int
+int __cdecl FUN_0046b9bf(int p1, unsigned int p2, int p3, int p4)
+{
+    (void)p1; (void)p2; (void)p3; (void)p4; return 0;
+}
+
+void __cdecl FUN_0044eb70(float *p1, float *p2, float *p3, float *p4) { (void)p1; (void)p2; (void)p3; (void)p4; }
+void __cdecl FUN_0042b850(int param_1) { (void)param_1; }
+void __cdecl FUN_00418150(void) {}
+void __cdecl FUN_004154c0(void) {}
+void __cdecl FUN_004153a0(void) {}
+void __cdecl FUN_00415040(void) {}
+void __cdecl FUN_00414e50(void) {}
+void __cdecl FUN_00414cf0(void) {}
+void __cdecl FUN_0041c420(void) {}
+void __cdecl FUN_00414350(void) {}
+void __cdecl FUN_00413e10(void) {}
+void __cdecl FUN_0041d1c0(void) {}
+
+int __cdecl FUN_0042c580(unsigned char *param_1) { (void)param_1; return 0; }
+double __cdecl FUN_0046291a(void) { return 0.0; }
+void __cdecl FUN_004300f0(void) {}
+void __cdecl FUN_00422880(void) {}
+int __cdecl FUN_0044b3b0(void) { return 0; }

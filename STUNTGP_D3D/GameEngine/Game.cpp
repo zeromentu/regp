@@ -7,7 +7,7 @@
 // FUN_42f1c0 is defined elsewhere; returns a float from an int argument (__cdecl).
 float __cdecl FUN_42f1c0(int a1);
 
-// FUN_461150 is defined elsewhere; best-effort signature based on the call site.
+// FUN_461150 is declared in funcs.h; forward declaration for Game.cpp.
 void __cdecl FUN_461150(int a1, int a2, int a3, int a4, int a5);
 
 // Functions implemented later in this file.
@@ -18,11 +18,6 @@ void __fastcall FUN_44f1a0(void *thisptr, int unused, float p2, float p3, float 
 float __cdecl FUN_42f1c0(int a1)
 {
     return 0.0f;
-}
-
-void __cdecl FUN_461150(int a1, int a2, int a3, int a4, int a5)
-{
-    return;
 }
 
 // Stubs for functions not yet decompiled.

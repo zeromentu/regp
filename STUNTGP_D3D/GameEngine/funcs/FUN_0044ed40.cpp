@@ -6,14 +6,14 @@
 void __fastcall FUN_0044ed40(float *param_1)
 {
     double fVar1 = (double)param_1[2] * param_1[2] + (double)param_1[1] * param_1[1] + (double)*param_1 * *param_1;
-    if (fVar1 == 0.0)
+    if (fVar1 == 0.0f)
     {
         param_1[2] = 0.0f;
         param_1[1] = 0.0f;
         *param_1 = 0.0f;
         return;
     }
-    double fVar2 = 1.0 / sqrt(fVar1);
+    double fVar2 = 1.0f / sqrt(fVar1);
     *param_1 = (float)(fVar2 * *param_1);
     param_1[1] = (float)(fVar2 * param_1[1]);
     param_1[2] = (float)(fVar2 * param_1[2]);

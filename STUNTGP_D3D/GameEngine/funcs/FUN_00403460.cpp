@@ -15,7 +15,7 @@ void FUN_00403460(void)
         float fVar1 = *(float *)((char *)puVar4 + 8) - *(float *)(iVar7 + 0x1bac);
         float fVar3 = *(float *)((char *)puVar4 + 0xc) - *(float *)(iVar7 + 0x1bb0);
         float fVar2 = *(float *)((char *)puVar4 + 0x10) - *(float *)(iVar7 + 0x1bb4);
-        if (*(const float *)0x46e250 < fVar1 * fVar1 + fVar3 * fVar3 + fVar2 * fVar2) {
+        if (fVar1 * fVar1 + fVar3 * fVar3 + fVar2 * fVar2 > *(const float *)0x46e250) {
             *(int *)((char *)puVar4 + 0x1a4) = 600;
         }
         if (*(int *)((char *)puVar4 + 0x1a4) != 0) {

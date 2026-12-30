@@ -1,4 +1,22 @@
-#ifdef 0
+// Type definitions used by Ghidra-decompiled functions
+typedef unsigned char undefined1;
+typedef unsigned short undefined2;
+typedef unsigned int undefined4;
+
+// Size type for string/pointer operations
+#ifndef _SIZE_T_DEFINED
+#define _SIZE_T_DEFINED
+typedef unsigned int size_t;
+#endif
+
+// MSVC runtime helpers used by decompiled functions
+int __cdecl __ftol(double param_1);
+
+// Internal MSVCRT functions (STUNTGP_D3D custom implementations)
+size_t _strlen(const char *s);
+void *FUN_0046b120(void *dest, const void *src, size_t count); // _memmove at 0x46b120
+
+#if 0
 // For LEGO1 symbols only
 
 // aka `operator new`
