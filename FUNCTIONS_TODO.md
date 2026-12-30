@@ -532,7 +532,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x41fb10 | FUN_0041fb10 | pendente |  |  |  |  |
 | 0x41fc70 | FUN_0041fc70 | pendente |  |  |  |  |
 | 0x41fd20 | FUN_0041fd20 | pendente |  |  |  |  |
-| 0x41fda0 | FUN_0041fda0 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x41fda0 | FUN_0041fda0 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x41fd20 (FUN_0041fd20) |
 | 0x41fde0 | FUN_0041fde0 | pendente |  |  |  |  |
 | 0x41fe80 | FUN_0041fe80 | pendente |  |  |  |  |
 | 0x41feb0 | FUN_0041feb0 | pendente |  |  |  |  |
