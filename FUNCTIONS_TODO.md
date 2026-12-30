@@ -1973,7 +1973,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x46bd0d | FUN_0046bd0d | pendente |  |  |  |  |
 | 0x46c1de | FUN_0046c1de | pendente |  |  |  |  |
 | 0x46c327 | FUN_0046c327 | pendente |  |  |  |  |
-| 0x46c3ef | FUN_0046c3ef | pendente |  |  |  |  |
+| 0x46c3ef | FUN_0046c3ef | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x46c420 | __allshl | pendente |  |  |  |  |
 | 0x46c43f | FUN_0046c43f | pendente |  |  |  |  |
 | 0x46c4ad | FUN_0046c4ad | pendente |  |  |  |  |
