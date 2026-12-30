@@ -1885,7 +1885,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x466486 | FUN_00466486 | pendente |  |  |  |  |
 | 0x466539 | __freebuf | pendente |  |  |  |  |
 | 0x466564 | FUN_00466564 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-29 |  | Bloqueada por: 0x46659f (FUN_0046659f) |
-| 0x46659f | FUN_0046659f | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
+| 0x46659f | FUN_0046659f | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x4695e5 (FUN_004695e5) |
 | 0x466604 | flsall | pendente |  |  |  |  |
 | 0x466671 | FUN_00466671 | pronta | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-29 |  | funcs/FUN_00466671.cpp; inlined pelo compilador; 0.00% |
 | 0x4667e1 | FUN_004667e1 | pendente |  |  |  |  |
