@@ -1213,7 +1213,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x441340 | FUN_00441340 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x441380 (FUN_00441380) |
 | 0x441380 | FUN_00441380 | pendente |  |  |  |  |
 | 0x441d70 | FUN_00441d70 | pendente |  |  |  |  |
-| 0x441dc0 | FUN_00441dc0 | pendente |  |  |  |  |
+| 0x441dc0 | FUN_00441dc0 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x441e20 | FUN_00441e20 | pendente |  |  |  |  |
 | 0x441ec0 | FUN_00441ec0 | pendente |  |  |  |  |
 | 0x441f00 | FUN_00441f00 | pendente |  |  |  |  |
