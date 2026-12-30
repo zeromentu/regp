@@ -1447,7 +1447,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x44f0e0 | FUN_0044f0e0 | pendente |  |  |  |  |
 | 0x44f150 | FUN_0044f150 | pendente |  |  |  |  |
 | 0x44f1a0 | FUN_0044f1a0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/Game.cpp; 25.42% |
-| 0x44f280 | FUN_0044f280 | pendente |  |  |  |  |
+| 0x44f280 | FUN_0044f280 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x44f360 | FUN_0044f360 | pendente |  |  |  |  |
 | 0x44f420 | FUN_0044f420 | pendente |  |  |  |  |
 | 0x44f4c0 | FUN_0044f4c0 | concluida | Buffy | 2026-12-29 | 2026-12-29 | STUNTGP_D3D/GameEngine/Game.cpp; 0% |
