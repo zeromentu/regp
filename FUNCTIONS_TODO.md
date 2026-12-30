@@ -1344,7 +1344,7 @@ Resumo (2026-12-29): 1891 pendentes, 0 em trabalho, 71 concluídas, 2 parcial, 1
 | 0x446110 | FUN_00446110 | pendente |  |  |  |  |
 | 0x446180 | FUN_00446180 | pendente |  |  |  |  |
 | 0x446290 | FUN_00446290 | bloqueada | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  | Bloqueada por: 0x462a1b (FUN_00462a1b) |
-| 0x446340 | FUN_00446340 | pendente |  |  |  |  |
+| 0x446340 | FUN_00446340 | em trabalho | agent-4d20784ca28d43eba01fa673fcc02bbc | 2026-12-30 |  |  |
 | 0x4463b0 | FUN_004463b0 | pendente |  |  |  |  |
 | 0x4466a0 | FUN_004466a0 | pendente |  |  |  |  |
 | 0x446700 | FUN_00446700 | pendente |  |  |  |  |
