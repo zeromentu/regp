@@ -5,7 +5,7 @@ typedef unsigned short undefined2;
 
 // Extern globals used by this function
 extern unsigned short DAT_004d5cc0;
-extern undefined4 DAT_004a1460;
+extern unsigned int DAT_004a1460;
 
 // FUNCTION: STUNTGP_D3D 0x4199a0
 void FUN_004199a0(void)

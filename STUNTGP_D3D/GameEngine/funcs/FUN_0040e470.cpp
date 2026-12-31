@@ -22,5 +22,5 @@ void FUN_0040e470(void)
             *(undefined4 *)(iVar2 + 0x1cf8) = 0;
         }
     }
-    return;
+
 }

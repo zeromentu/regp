@@ -75,5 +75,5 @@ void __fastcall FUN_0042c740(char *param_1)
         DAT_0058c234 = DAT_0058c234 + ~uVar3;
         DAT_0058c540[DAT_0058c808 * 2] = 0;
     }
-    return;
+
 }

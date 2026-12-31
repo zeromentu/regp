@@ -63,7 +63,7 @@ unsigned int __cdecl FUN_004215b0(void) { return 0; }
 void __cdecl FUN_00421c30(float param_1) { (void)param_1; }
 
 // FUN_00432e00: unsigned int* param - both fastcall and cdecl
-void __fastcall FUN_00432e00(unsigned int *param_1) { (void)param_1; }
+// [removed duplicate stub] void __fastcall FUN_00432e00(unsigned int *param_1) { (void)param_1; }
 
 // FUN_00434980: fastcall with correct signature (unsigned int*,char*,int*)
 void __fastcall FUN_00434980(unsigned int *param_1, char *param_2, int *param_3) { (void)param_1; (void)param_2; (void)param_3; }
@@ -166,3 +166,83 @@ double __cdecl FUN_0046291a(void) { return 0.0; }
 void __cdecl FUN_004300f0(void) {}
 void __cdecl FUN_00422880(void) {}
 int __cdecl FUN_0044b3b0(void) { return 0; }
+
+// ===== Stubs para FUN_00441d70, FUN_00441f00, FUN_00442120, FUN_00442180, FUN_004427b0 =====
+
+// FUN_00441d70 dependencies
+// [removed duplicate stub] void __fastcall FUN_00402e90(void) {}
+// [removed duplicate stub] void __fastcall FUN_00432a60(void) {}
+// [removed duplicate stub] void __fastcall FUN_00433ee0(void) {}
+void __fastcall FUN_004328c0(void) {}
+
+
+// FUN_00441f00 dependencies
+
+// FUN_00442120 dependencies
+// [removed duplicate stub] void __fastcall FUN_0042f1a0(void) {}
+// [removed duplicate stub] void __fastcall FUN_0042eab0(void) {}
+// [removed duplicate stub] void __fastcall FUN_004624b0(void) {}
+
+// FUN_00442180 dependencies
+// [removed duplicate stub] void __fastcall FUN_0043d180(void) {}
+// [removed duplicate stub] void __fastcall FUN_00431800(void) {}
+// [removed duplicate stub] void __fastcall FUN_00422a60(void) {}
+// [removed duplicate stub] void __fastcall FUN_004621d0(void) {}
+// [removed duplicate stub] void __fastcall FUN_0042eaf0(void) {}
+
+// Additional stubs needed by other functions
+void __fastcall FUN_00462090(void) {}
+// [removed duplicate stub] void __fastcall FUN_00445f80(void) {}
+void __fastcall FUN_004249b0(void) {}
+// [removed duplicate stub] void __fastcall FUN_00442030(void) {}
+
+// FUN_004427b0 dependencies
+int __fastcall FUN_004421f0(void) { return 0; }
+// [removed duplicate stub] void __fastcall FUN_00442640(void) {}
+// [removed duplicate stub] void __fastcall FUN_0042e420(void) {}
+// [removed duplicate stub] void __fastcall FUN_00432f60(void) {}
+
+// ===== Missing global definitions =====
+int DAT_0061297c;
+int *DAT_00612cf8;
+int DAT_0060d61c;
+int _DAT_00612984;
+int DAT_00612d00;
+int DAT_00612d04;
+int DAT_0060df9c;
+
+// ===== Missing stubs for new functions =====
+
+// FUN_0043d200 dependencies
+void __cdecl FUN_00436ed0(void) {}
+void __cdecl FUN_0043eff0(void) {}
+int __cdecl thunk_FUN_00441210(void) { return 0; }
+void __cdecl FUN_0043c000(void) {}
+int __cdecl FUN_0043efc0(void) { return 0; }
+int __cdecl FUN_00452d70(void) { return 0; }
+
+// FUN_0043d250 dependencies
+void __cdecl FUN_0043f6b0(void) {}
+void __cdecl FUN_00437ec0(void) {}
+
+// FUN_00441dc0 dependencies
+void __cdecl FUN_004420e0(void) {}
+void __fastcall FUN_00442a40(int param_1, int param_2, int param_3, int param_4, int param_5) { (void)param_1; (void)param_2; (void)param_3; (void)param_4; (void)param_5; }
+
+// FUN_00441f70 dependencies
+void __cdecl FUN_0045f8f0(void) {}
+
+// FUN_00442100 dependencies
+int __cdecl FUN_00434820(void) { return 0; }
+
+// FUN_00442a00/FUN_00442a20 dependencies
+void __cdecl FUN_004428a0(void) {}
+
+// FUN_00442be0 dependencies
+void __cdecl FUN_00442b60(void) {}
+
+// ===== Missing globals for new functions =====
+int DAT_005e37b8;
+int DAT_005df5f0;
+int DAT_00498430;
+int DAT_00612d08;

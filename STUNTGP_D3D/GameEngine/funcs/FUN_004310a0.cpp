@@ -44,5 +44,5 @@ LAB_00431122:
             return;
         }
     }
-    return;
+
 }

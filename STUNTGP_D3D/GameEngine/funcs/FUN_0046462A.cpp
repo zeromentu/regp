@@ -1,0 +1,155 @@
+#include "../Game.h"
+#include "funcs.h"
+#include "library_msvc.h"
+
+typedef char undefined;
+typedef unsigned char byte;
+typedef unsigned int uint;
+typedef unsigned short ushort;
+typedef __int64 longlong;
+typedef unsigned __int64 ulonglong;
+typedef long double float10;
+typedef int code(...);
+
+// Extern globals used by this function
+extern int DAT_00496300;
+extern int DAT_00496320;
+extern int DAT_00637ac0;
+extern char DAT_00495fe0;
+
+// Forward declarations for callees
+int FUN_004695e5(int, int, int);
+int FUN_0046993d(int, int, int);
+int FUN_0046b45e(int);
+int FUN_0046b4a2(int);
+
+// FUNCTION: STUNTGP_D3D 0x0046462a
+uint FUN_0046462a(uint param_1,int *param_2)
+
+
+
+{
+
+  uint uVar1;
+
+  uint uVar2;
+
+  int iVar3;
+
+  int *piVar4;
+
+  int iVar5;
+
+  undefined *puVar6;
+
+  
+
+  piVar4 = param_2;
+
+  uVar1 = param_2[3];
+
+  uVar2 = param_2[4];
+
+  if (((uVar1 & 0x82) == 0) || ((uVar1 & 0x40) != 0)) {
+
+LAB_00464733:
+
+    param_2[3] = uVar1 | 0x20;
+
+  }
+
+  else {
+
+    if ((uVar1 & 1) != 0) {
+
+      param_2[1] = 0;
+
+      if ((uVar1 & 0x10) == 0) goto LAB_00464733;
+
+      *param_2 = param_2[2];
+
+      param_2[3] = uVar1 & 0xfffffffe;
+
+    }
+
+    uVar1 = param_2[3];
+
+    param_2[1] = 0;
+
+    param_2 = (int *)0x0;
+
+    piVar4[3] = uVar1 & 0xffffffef | 2;
+
+    if (((uVar1 & 0x10c) == 0) &&
+
+       (((piVar4 != (int *)&DAT_00496300 && (piVar4 != (int *)&DAT_00496320)) ||
+
+        (iVar5 = FUN_0046b4a2(uVar2), iVar5 == 0)))) {
+
+      FUN_0046b45e((int)(piVar4));
+
+    }
+
+    if ((*(ushort *)(piVar4 + 3) & 0x108) == 0) {
+
+      iVar5 = 1;
+
+      param_2 = (int *)FUN_004695e5(uVar2,(int)(&param_1),1);
+
+    }
+
+    else {
+
+      iVar3 = piVar4[2];
+
+      iVar5 = *piVar4 - iVar3;
+
+      *piVar4 = iVar3 + 1;
+
+      piVar4[1] = piVar4[6] + -1;
+
+      if (iVar5 < 1) {
+
+        if (uVar2 == 0xffffffff) {
+
+          puVar6 = &DAT_00495fe0;
+
+        }
+
+        else {
+
+          puVar6 = (undefined *)((&DAT_00637ac0)[(int)uVar2 >> 5] + (uVar2 & 0x1f) * 8);
+
+        }
+
+        if ((puVar6[4] & 0x20) != 0) {
+
+          FUN_0046993d(uVar2,0,2);
+
+        }
+
+      }
+
+      else {
+
+        param_2 = (int *)FUN_004695e5(uVar2,iVar3,iVar5);
+
+      }
+
+      *(undefined1 *)piVar4[2] = (undefined1)param_1;
+
+    }
+
+    if (param_2 == (int *)iVar5) {
+
+      return param_1 & 0xff;
+
+    }
+
+    piVar4[3] = piVar4[3] | 0x20;
+
+  }
+
+  return 0xffffffff;
+
+}

@@ -28,5 +28,5 @@ void FUN_0040bfb0(void)
     if (fVar2 < fVar1) {
         *(float *)(iVar3 + 0x7214) = fVar2;
     }
-    return;
+
 }

@@ -29,7 +29,13 @@ extern DWORD g_61c388;
 
 extern DWORD g_61c35c;
 extern float g_61c36c;
-extern DWORD g_61c39c;
+extern DWORD g_61c364;
+extern void *g_61c368;
+extern void *g_61c380;
+extern HINSTANCE g_61c38c;
+extern HWND g_61c398;
+extern float g_61c39c;
+extern unsigned int g_61c3a0[0x280];
 
 extern char g_62ddfc;
 extern WPARAM g_61c374;

@@ -41,5 +41,5 @@ void FUN_00431790(void)
         *puVar2 = 0;
         puVar2 = puVar2 + 1;
     }
-    return;
+
 }

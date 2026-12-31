@@ -40,5 +40,5 @@ void FUN_00402ad0(void)
     *(undefined4 *)(puVar3 + 0x38) = *(undefined4 *)(&DAT_0048a5d8 + uVar4 * 4);
     *(undefined4 *)(puVar3 + 0x3c) = *(undefined4 *)((int *)PTR_DAT_004945d8 + uVar4 * 4);
     *(undefined4 *)(puVar3 + 0x40) = 0;
-    return;
+
 }

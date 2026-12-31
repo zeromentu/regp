@@ -49,5 +49,5 @@ void FUN_004025d0(void)
         }
     }
     FUN_00402580();
-    return;
+
 }

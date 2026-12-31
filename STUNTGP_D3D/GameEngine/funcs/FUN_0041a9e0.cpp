@@ -25,5 +25,5 @@ void FUN_0041a9e0(void)
             *(undefined4 *)(iVar2 + 0x236c) = 0x10;
         }
     }
-    return;
+
 }

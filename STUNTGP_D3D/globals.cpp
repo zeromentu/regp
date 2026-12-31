@@ -53,7 +53,25 @@ DWORD g_61c35c = 0;
 float g_61c36c = 0.0f;
 
 // GLOBAL: STUNTGP_D3D 0x61c39c
-DWORD g_61c39c = 0;
+float g_61c39c = 0.0f;
+
+// GLOBAL: STUNTGP_D3D 0x61c364
+DWORD g_61c364 = 0;
+
+// GLOBAL: STUNTGP_D3D 0x61c368
+void *g_61c368 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x61c380
+void *g_61c380 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x61c38c
+HINSTANCE g_61c38c = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x61c398
+HWND g_61c398 = NULL;
+
+// GLOBAL: STUNTGP_D3D 0x61c3a0
+unsigned int g_61c3a0[0x280];
 
 // GLOBAL: STUNTGP_D3D 0x62ddfc
 char g_62ddfc = 0;
@@ -857,3 +875,214 @@ char *PTR_DAT_00482c44;
 char *PTR_s_DUMMY_00482c0c;
 char *s__s__s_004794e0;
 char *s_L_CAR_d_TYRE_0047783c;
+
+// String constants for window creation
+char *s_AppMenu_00486474 = "AppMenu";
+char *s_Stunt_GP_0048647c = "Stunt_GP";
+char *s_Stunt_GP_00486488 = "Stunt_GP";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Agent-2 batch globals
+int DAT_00472c74 = 0;
+int DAT_00473a24 = 0;
+int DAT_00479420 = 0;
+int DAT_00479422 = 0;
+int DAT_00479424 = 0;
+int DAT_00479426 = 0;
+int DAT_00479428 = 0;
+int DAT_0047942a = 0;
+int DAT_0047942c = 0;
+int DAT_0047942e = 0;
+int DAT_00479430 = 0;
+int DAT_00479432 = 0;
+int DAT_00479434 = 0;
+int DAT_00479436 = 0;
+int DAT_00479438 = 0;
+int DAT_0047943a = 0;
+int DAT_0047943c = 0;
+int DAT_0047943e = 0;
+int DAT_00479440 = 0;
+int DAT_00479442 = 0;
+int DAT_00479444 = 0;
+int DAT_00479446 = 0;
+int DAT_00479448 = 0;
+int DAT_0047944a = 0;
+int DAT_0047944c = 0;
+int DAT_0047944e = 0;
+int DAT_00479450 = 0;
+int DAT_00479452 = 0;
+int DAT_00482718 = 0;
+int DAT_00482f38 = 0;
+int DAT_004864e8 = 0;
+int DAT_0049a164 = 0;
+int DAT_0049a418 = 0;
+int DAT_0049c47c = 0;
+int DAT_0049c47d = 0;
+int DAT_0049c47e = 0;
+int DAT_0049c47f = 0;
+int DAT_0049c480 = 0;
+int DAT_0049c481 = 0;
+int DAT_0049c482 = 0;
+int DAT_0049c483 = 0;
+int DAT_0049c484 = 0;
+int DAT_0049c485 = 0;
+int DAT_0049c488 = 0;
+int DAT_0049c4a2 = 0;
+int DAT_0049c4a3 = 0;
+int DAT_0049c4a4 = 0;
+int DAT_0049c4a5 = 0;
+int DAT_0049c4a6 = 0;
+int DAT_0049c4a7 = 0;
+int DAT_0049c4a8 = 0;
+int DAT_0049c4a9 = 0;
+int DAT_0049c4aa = 0;
+int DAT_0049c4ab = 0;
+int DAT_004a34c8 = 0;
+int DAT_004d5b1c = 0;
+int DAT_004d5b24 = 0;
+int DAT_005715d4 = 0;
+int DAT_005717d4 = 0;
+int DAT_005728d8 = 0;
+int DAT_005728dc = 0;
+int DAT_00572ce8 = 0;
+int DAT_00576554 = 0;
+int DAT_00576618 = 0;
+int DAT_00576624 = 0;
+int DAT_0057662c = 0;
+int DAT_00576630 = 0;
+int DAT_00576634 = 0;
+int DAT_00576638 = 0;
+int DAT_0057663c = 0;
+int DAT_00576640 = 0;
+int DAT_00576644 = 0;
+int DAT_00576648 = 0;
+int DAT_0057664c = 0;
+int DAT_00576650 = 0;
+int DAT_00576654 = 0;
+int DAT_00576660 = 0;
+int DAT_00576680 = 0;
+int DAT_00576bc4 = 0;
+int DAT_00576bc8 = 0;
+int DAT_00576bd8 = 0;
+int DAT_00576bec = 0;
+int DAT_00576bf0 = 0;
+int DAT_00576bf4 = 0;
+int DAT_00576c38 = 0;
+int DAT_00576c3c = 0;
+int DAT_0057b41c = 0;
+int DAT_00589e10 = 0;
+int DAT_00589e24 = 0;
+int DAT_00589e28 = 0;
+int DAT_00589e3c = 0;
+unsigned int DAT_005df560 = 0;
+unsigned short DAT_005df678 = 0;
+unsigned short DAT_005df8d8 = 0;
+unsigned short DAT_005dfbfc = 0;
+unsigned int DAT_005e0f7c = 0;
+unsigned int DAT_005e12bc = 0;
+unsigned int DAT_005e130c = 0;
+unsigned short DAT_005e1360 = 0;
+int DAT_005fd254 = 0;
+unsigned int DAT_005ff3e8 = 0;
+int DAT_005ff3ec = 0;
+int DAT_005ff3f0 = 0;
+int DAT_005ff3f4 = 0;
+int DAT_005ff3f8 = 0;
+int DAT_005ff3fc = 0;
+int DAT_005ff400 = 0;
+int DAT_005ff440 = 0;
+int DAT_005ff448 = 0;
+int DAT_005ff454 = 0;
+int DAT_005ff458 = 0;
+int DAT_005ff45c = 0;
+int DAT_005ff460 = 0;
+int DAT_005ff464 = 0;
+int DAT_005ff468 = 0;
+int DAT_005ff46c = 0;
+int DAT_005ff4a0 = 0;
+int DAT_005ff4a4 = 0;
+int DAT_005ff4a8 = 0;
+int DAT_005ff4ac = 0;
+int DAT_005ff4b4 = 0;
+int DAT_0060d618 = 0;
+int DAT_0060d7cc = 0;
+int DAT_0060f094 = 0;
+int DAT_0060f2b0 = 0;
+int DAT_0060f2c0 = 0;
+int DAT_00612990 = 0;
+int DAT_0061299c = 0;
+int DAT_00612be8 = 0;
+int DAT_00612bec = 0;
+int DAT_00612bf0 = 0;
+int DAT_00612bf4 = 0;
+int DAT_0061b634 = 0;
+int DAT_0061b744 = 0;
+int DAT_0061c368 = 0;
+int DAT_0061c3a0 = 0;
+int DAT_0061c50c = 0;
+int DAT_0061c5ec = 0;
+int DAT_0061c5f0 = 0;
+int DAT_006243b8 = 0;
+int DAT_006244ec = 0;
+int DAT_006244f8 = 0;
+int DAT_00624500 = 0;
+int DAT_00624530 = 0;
+unsigned int DAT_0062457c = 0;
+int DAT_00624980 = 0;
+int DAT_00624984 = 0;
+int DAT_00624988 = 0;
+int DAT_0062498c = 0;
+unsigned int DAT_0062d480 = 0;
+int DAT_0062d49b = 0;
+int DAT_0062d598 = 0;
+int DAT_0062d5ac = 0;
+int DAT_0062d738 = 0;
+unsigned int DAT_0062dcf0 = 0;
+int DAT_0062dd0b = 0;
+int DAT_00636448 = 0;
+void * PTR_DAT_00474630 = 0;
+int _DAT_00473a28 = 0;
+int _DAT_00499f8c = 0;
+int _DAT_004d5b18 = 0;
+int _DAT_00576b6c = 0;
+int _DAT_00576b8c = 0;
+int _DAT_00576b90 = 0;
+int _DAT_00576bdc = 0;
+int _DAT_00576be4 = 0;
+int _DAT_00576be8 = 0;
+int _DAT_00576c40 = 0;
+int _DAT_00576c44 = 0;
+int _DAT_00576c48 = 0;
+int _DAT_00576c4c = 0;
+int _DAT_00576c50 = 0;
+int _DAT_00576c54 = 0;
+int _DAT_00576c58 = 0;
+int _DAT_00576c5c = 0;
+int _DAT_00576c60 = 0;
+int _DAT_00576c64 = 0;
+int _DAT_00576c68 = 0;
+int _DAT_005898c8 = 0;
+int _DAT_005fd248 = 0;
+int _DAT_005fd24c = 0;
+int _DAT_005fd250 = 0;
+int _DAT_005ff444 = 0;
+int _DAT_005ff44c = 0;
+int _DAT_005ff450 = 0;
+int _DAT_00612cf8 = 0;
+int _DAT_006243bc = 0;
+int _DAT_006244f4 = 0;
+int _DAT_006244fc = 0;

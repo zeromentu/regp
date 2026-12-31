@@ -22,5 +22,5 @@ void FUN_00423230(int *param_1, char param_2)
             FUN_0044e4a0();
         }
     }
-    return;
+
 }

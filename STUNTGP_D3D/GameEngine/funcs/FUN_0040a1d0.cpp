@@ -42,5 +42,5 @@ void FUN_0040a1d0(void)
         pfVar6 = pfVar6 + 1;
     } while (uVar5 < 0x80);
     *(float *)(iVar4 + 0x1d04) = *(float *)(iVar4 + 0x46c) * *(float *)(iVar4 + 0x1d04);
-    return;
+
 }

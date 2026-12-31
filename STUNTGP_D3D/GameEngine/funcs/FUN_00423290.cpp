@@ -30,5 +30,5 @@ void FUN_00423290(int *param_1, char param_2, undefined4 param_3, undefined4 par
             FUN_0044e4a0();
         }
     }
-    return;
+
 }

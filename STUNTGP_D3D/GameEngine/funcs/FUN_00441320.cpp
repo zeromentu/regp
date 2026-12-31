@@ -4,7 +4,7 @@
 typedef unsigned int undefined4;
 
 // Extern globals used by this function
-extern undefined4 DAT_00608d88;
+extern unsigned int DAT_00608d88;
 
 // FUNCTION: STUNTGP_D3D 0x441320
 undefined4 __fastcall FUN_00441320(undefined4 *param_1,int param_2)

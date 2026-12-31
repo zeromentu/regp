@@ -5,11 +5,11 @@
 
 // ---- fastcall variants of functions defined as cdecl in zz_tmp_stubs.cpp ----
 
-void __fastcall FUN_00402580(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00402580(void) { return; }
 
-unsigned int __fastcall FUN_004215b0(void) { return 0; }
+// [removed duplicate stub] unsigned int __fastcall FUN_004215b0(void) { return 0; }
 
-void __fastcall FUN_00421c30(float param_1) { (void)param_1; }
+// [removed duplicate stub] void __fastcall FUN_00421c30(float param_1) { (void)param_1; }
 
 void __fastcall FUN_00434a40(unsigned int *param_1, char *param_2, int *param_3)
 {
@@ -49,15 +49,15 @@ void __cdecl FUN_0046280c(void *param_1, const char *param_2, void *param_3, int
 
 void __fastcall FUN_004028f0(int param_1, int param_2) { (void)param_1; (void)param_2; }
 
-void __fastcall FUN_00403770(int param_1) { (void)param_1; }
+// [removed duplicate stub] void __fastcall FUN_00403770(int param_1) { (void)param_1; }
 
-void __fastcall FUN_004038c0(int param_1) { (void)param_1; }
+// [removed duplicate stub] void __fastcall FUN_004038c0(int param_1) { (void)param_1; }
 
 int __fastcall FUN_004028d0(int param_1) { (void)param_1; return 0; }
 
 int __fastcall FUN_00403800(int param_1) { (void)param_1; return 0; }
 
-void __fastcall FUN_0040cc90(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_0040cc90(void) { return; }
 
 void __fastcall FUN_0044eb70(float *p1, float *p2, float *p3, float *p4)
 {
@@ -97,31 +97,31 @@ void __fastcall FUN_00409180(void) { return; }
 
 void __fastcall FUN_0042b850(int param_1) { (void)param_1; }
 
-void __fastcall FUN_00418150(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00418150(void) { return; }
 
-void __fastcall FUN_004154c0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_004154c0(void) { return; }
 
-void __fastcall FUN_004153a0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_004153a0(void) { return; }
 
-void __fastcall FUN_00415040(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00415040(void) { return; }
 
-void __fastcall FUN_00414e50(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00414e50(void) { return; }
 
-void __fastcall FUN_00414cf0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00414cf0(void) { return; }
 
-void __fastcall FUN_0041c420(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_0041c420(void) { return; }
 
-void __fastcall FUN_00414350(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00414350(void) { return; }
 
-void __fastcall FUN_00413e10(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_00413e10(void) { return; }
 
-void __fastcall FUN_0041d1c0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_0041d1c0(void) { return; }
 
 void __fastcall FUN_0044eda0(void) { return; }
 
-void __fastcall FUN_004229e0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_004229e0(void) { return; }
 
-void __fastcall FUN_0044e4a0(void) { return; }
+// [removed duplicate stub] void __fastcall FUN_0044e4a0(void) { return; }
 
 void __fastcall FUN_0042c6a0(unsigned int *param_1) { (void)param_1; }
 
@@ -139,7 +139,7 @@ int __fastcall FUN_0044b3b0(void) { return 0; }
 
 unsigned int __fastcall FUN_00462f9e(int param_1) { (void)param_1; return 0; }
 
-void __fastcall FUN_00462f9e(void *param_1) { (void)param_1; }
+// [removed duplicate stub] void __fastcall FUN_00462f9e(void *param_1) { (void)param_1; }
 
 void *__fastcall FUN_0046b120(void *dest, const void *src, unsigned int count)
 {

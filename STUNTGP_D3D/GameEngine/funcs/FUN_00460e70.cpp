@@ -4,7 +4,7 @@ typedef unsigned int undefined4;
 
 // Extern globals used by this function
 extern int DAT_0062f5b0;
-extern undefined4 DAT_0062ea18;
+extern unsigned int DAT_0062ea18;
 extern int *DAT_0062e0b0;
 extern unsigned char DAT_0062e120;
 

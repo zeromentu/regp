@@ -35,5 +35,5 @@ void FUN_00402950(void)
         }
         *(int *)(p + 0x1d8) = 0;
     }
-    return;
+
 }

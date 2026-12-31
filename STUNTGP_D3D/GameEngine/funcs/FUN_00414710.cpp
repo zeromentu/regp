@@ -87,5 +87,5 @@ void FUN_00414710(void)
          *(float *)(iVar25 + 0x1cbc) * *(float *)(iVar25 + 0x1ce0) -
          *(float *)(iVar25 + 0x1cdc) * *(float *)(iVar25 + 0x1cc0);
     FUN_0044ed40();
-    return;
+
 }

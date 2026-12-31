@@ -62,5 +62,5 @@ void FUN_00417e10(void)
         local_8 = local_8 + -1;
     } while (local_8 != 0);
     DAT_004d5bb8 = (int)&DAT_0049a1f8;
-    return;
+
 }

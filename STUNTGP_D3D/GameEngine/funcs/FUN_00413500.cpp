@@ -3,7 +3,7 @@
 typedef unsigned int undefined4;
 
 // Extern globals used by this function
-extern undefined4 DAT_0049bda0;
+extern unsigned int DAT_0049bda0;
 extern int DAT_0060f02c;
 
 // FUNCTION: STUNTGP_D3D 0x413500
