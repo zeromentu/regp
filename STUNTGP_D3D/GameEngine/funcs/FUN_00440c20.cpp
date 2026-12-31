@@ -1,19 +1,31 @@
 #include "../Game.h"
 #include "funcs.h"
-typedef unsigned int undefined4;
+#include "library_msvc.h"
+#pragma comment(linker, "/OPT:NOREF")
+#pragma auto_inline(off)
+#pragma inline_depth(0)
 
-// Extern global used by this function
-extern int DAT_006087a0;
+typedef char undefined;
+typedef unsigned char byte;
+typedef unsigned int uint;
+typedef unsigned short ushort;
+typedef __int64 longlong;
+typedef unsigned __int64 ulonglong;
+typedef long double float10;
+typedef int code(...);
 
-// Prototype for dependency (not in FUNCTIONS_TODO.md inventory)
-undefined4 FUN_00462f9e(int param_1);
+// Forward declarations for callees
+void __cdecl FUN_00462f9e(void *param_1);
 
-// FUNCTION: STUNTGP_D3D 0x440c20
+// FUNCTION: STUNTGP_D3D 0x00440c20
 void FUN_00440c20(void)
 {
-    if (DAT_006087a0 != 0) {
-        FUN_00462f9e(DAT_006087a0);
-        DAT_006087a0 = 0;
+    int iVar1;
+
+    iVar1 = *(int *)0x6087a0;
+    if (iVar1 != 0) {
+        FUN_00462f9e((void *)iVar1);
+        *(int *)0x6087a0 = 0;
     }
     return;
 }

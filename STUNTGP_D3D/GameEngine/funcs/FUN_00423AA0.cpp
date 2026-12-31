@@ -12,7 +12,7 @@ typedef long double float10;
 typedef int code(...);
 
 // Forward declarations for callees
-void FUN_00423a70(int param_1,undefined4 *param_2);
+undefined4 __stdcall FUN_00423a70(int param_1, undefined4 *param_2);
 
 // FUNCTION: STUNTGP_D3D 0x00423aa0
 bool __fastcall FUN_00423aa0(undefined4 *param_1)

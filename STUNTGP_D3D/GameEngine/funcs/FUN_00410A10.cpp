@@ -31,7 +31,7 @@ void FUN_00410800(void);
 void FUN_004108c0(void);
 void FUN_00410950(void);
 void FUN_004109e0(void);
-void FUN_004240e0(void);
+void __fastcall FUN_004240e0(int param_1);
 undefined4 FUN_00443770(void);
 undefined4 __fastcall FUN_0045ed60(int param_1);
 
@@ -50,7 +50,7 @@ void __fastcall FUN_00410a10(int param_1)
 
   
 
-  iVar1 = FUN_0045ed60(0);
+  iVar1 = FUN_0045ed60(param_1);
 
   if ((iVar1 != 0) && (iVar1 != 1)) {
 
@@ -60,7 +60,7 @@ void __fastcall FUN_00410a10(int param_1)
 
     DAT_004d5b24 = (int)(&DAT_0062d738 + param_1 * 0x1dc);
 
-    FUN_004240e0();
+    FUN_004240e0(param_1);
 
     if ((DAT_00612be8 != 2) && (DAT_0061294c != 1)) {
 

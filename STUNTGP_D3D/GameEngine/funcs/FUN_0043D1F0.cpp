@@ -1,6 +1,9 @@
 #include "../Game.h"
 #include "funcs.h"
 #include "library_msvc.h"
+#pragma comment(linker, "/OPT:NOREF")
+#pragma auto_inline(off)
+#pragma inline_depth(0)
 
 typedef char undefined;
 typedef unsigned char byte;
@@ -11,13 +14,11 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
+// Forward declarations for callees
+undefined4 FUN_0043d420(void);
+
 // FUNCTION: STUNTGP_D3D 0x0043d1f0
 undefined4 thunk_FUN_0043d420(void)
-
-
-
 {
-
-  return 0;
-
+    return FUN_0043d420();
 }

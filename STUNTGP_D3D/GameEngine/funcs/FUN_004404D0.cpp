@@ -17,12 +17,14 @@ byte __fastcall FUN_004404e0(undefined4 param_1,int param_2,undefined4 param_3);
 extern char s_setup_bin_00479a5c[];
 
 // FUNCTION: STUNTGP_D3D 0x004404d0
-int FUN_004404d0(void)
+void FUN_004404d0(void)
 
 
 
 {
 
-  return (int)FUN_004404e0((unsigned int)(s_setup_bin_00479a5c), 0, 0);
+  FUN_004404e0((unsigned int)(s_setup_bin_00479a5c), 0, 0);
+
+  return;
 
 }

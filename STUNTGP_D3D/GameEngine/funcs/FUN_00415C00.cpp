@@ -38,7 +38,7 @@ int FUN_0042f1c0(int);
 int __fastcall FUN_0042f1f0(int param_1);
 
 // FUNCTION: STUNTGP_D3D 0x00415c00
-void __fastcall FUN_00415c00(undefined4 *param_1,float *param_2)
+void __fastcall FUN_00415c00(undefined4 *param_1,float *param_2,float param_3)
 
 
 

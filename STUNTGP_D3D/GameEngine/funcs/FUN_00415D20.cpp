@@ -34,7 +34,7 @@ extern int DAT_006131dc;
 extern int DAT_006131e0;
 
 // FUNCTION: STUNTGP_D3D 0x00415d20
-void __fastcall FUN_00415d20(undefined4 *param_1,undefined4 *param_2)
+void __fastcall FUN_00415d20(undefined4 *param_1,undefined4 *param_2,float param_3)
 
 
 

@@ -1,6 +1,9 @@
 #include "../Game.h"
 #include "funcs.h"
 #include "library_msvc.h"
+#pragma comment(linker, "/OPT:NOREF")
+#pragma auto_inline(off)
+#pragma inline_depth(0)
 
 typedef char undefined;
 typedef unsigned char byte;
@@ -12,26 +15,17 @@ typedef long double float10;
 typedef int code(...);
 
 // Extern globals used by this function
-extern int DAT_00612bf8;
+extern const char g_VERSION_DATE[];
+extern const char g_VERSION_TIME[];
+extern const char g_VERSION_FORMAT[];
+extern char g_VERSION_STRING[];
 
 // Forward declarations for callees
-undefined4 FUN_0046280c(undefined1 *param_1,undefined4 param_2,undefined1 param_3);
-
-extern char s_Version___s____s_004826b0[];
-extern char s_Nov_21_2000_004826a4[];
-extern char s_16_26_50_00482698[];
+int __cdecl FUN_0046280c(...);
 
 // FUNCTION: STUNTGP_D3D 0x00442010
 void FUN_00442010(void)
-
-
-
 {
-
-  FUN_0046280c((unsigned char *)(&DAT_00612bf8),(unsigned int)(s_Version___s____s_004826b0),(unsigned char)(s_Nov_21_2000_004826a4))
-
-  ;
-
-  return;
-
+    FUN_0046280c(g_VERSION_STRING, g_VERSION_FORMAT, g_VERSION_DATE, g_VERSION_TIME);
+    return;
 }

@@ -1,6 +1,9 @@
 #include "../Game.h"
 #include "funcs.h"
 #include "library_msvc.h"
+#pragma comment(linker, "/OPT:NOREF")
+#pragma auto_inline(off)
+#pragma inline_depth(0)
 
 typedef char undefined;
 typedef unsigned char byte;
@@ -11,32 +14,19 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
-// Extern globals used by this function
-extern int DAT_00589604;
-extern int DAT_0060d748;
-extern int DAT_00612bec;
-
 // Forward declarations for callees
-int FUN_00445f70(void);
-undefined4 FUN_0046280c(undefined1 *param_1,undefined4 param_2,undefined1 param_3);
-
-extern void *PTR_s_TRACK1_00482b88;
+int __fastcall FUN_00445f70(unsigned int param_1);
+int __cdecl FUN_0046280c(...);
 
 // FUNCTION: STUNTGP_D3D 0x004452e0
 void FUN_004452e0(void)
-
-
-
 {
+    int iVar1;
 
-  if (DAT_00612bec == 1) {
-
-    FUN_00445f70();
-
-    FUN_0046280c((unsigned char *)(&DAT_00589604),(unsigned int)((&PTR_s_TRACK1_00482b88)[DAT_0060d748]), 0);
-
-  }
-
-  return;
-
+    if (*(int *)0x612bec == 1) {
+        FUN_00445f70(*(int *)0x60d744);
+        iVar1 = *(int *)0x60d748;
+        FUN_0046280c(g_589604, *(void **)(0x482b88 + iVar1 * 4));
+    }
+    return;
 }

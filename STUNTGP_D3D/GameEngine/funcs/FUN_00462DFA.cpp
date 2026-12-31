@@ -15,7 +15,7 @@ typedef int code(...);
 int FUN_00462e1c(int, int, int);
 
 // FUNCTION: STUNTGP_D3D 0x00462dfa
-void FUN_00462dfa(undefined4 param_1)
+void __cdecl FUN_00462dfa(undefined4 param_1)
 
 
 

@@ -13,7 +13,7 @@ typedef int code(...);
 
 // Forward declarations for callees
 int FUN_00422a00(void);
-void FUN_00462dfa(undefined4 param_1);
+void __cdecl FUN_00462dfa(undefined4 param_1);
 
 // FUNCTION: STUNTGP_D3D 0x00422a80
 int __fastcall FUN_00422a80(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
