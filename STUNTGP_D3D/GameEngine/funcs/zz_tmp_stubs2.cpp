@@ -81,7 +81,6 @@ unsigned int __cdecl FUN_0046280c(unsigned char *param_1, int *param_2, int *par
 
 // ---- additional explicit fastcall variants needed with /Gr ----
 
-void __fastcall FUN_00402ab0(float param_1) { (void)param_1; }
 
 void __fastcall FUN_004028d0(void) { return; }
 
@@ -164,3 +163,6 @@ unsigned int __cdecl _strlen(const char *str)
     }
     return len;
 }
+
+
+

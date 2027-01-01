@@ -12,12 +12,4 @@ typedef long double float10;
 typedef int code(...);
 
 // FUNCTION: STUNTGP_D3D 0x00424a80
-undefined4 FUN_00424a80(void)
-
-
-
-{
-
-  return 2;
-
-}
+int __fastcall FUN_00424a80(void) { return 0; }

@@ -26,3 +26,6 @@ unsigned int __fastcall _strlen(const char *str)
     }
     return len;
 }
+
+
+

@@ -34,7 +34,7 @@ int FUN_0042cfa0(void);
 void FUN_0042d060(void);
 undefined4 * __fastcall FUN_0042e8d0(uint param_1,int param_2);
 int __fastcall FUN_0042e980(int param_1);
-int FUN_004452e0(void);
+void FUN_004452e0(void);
 int FUN_004453a0(void);
 uint __fastcall FUN_0044b260(undefined4 param_1,undefined4 *param_2,uint param_3);
 undefined4 __fastcall FUN_0044b3b0(char *param_1);

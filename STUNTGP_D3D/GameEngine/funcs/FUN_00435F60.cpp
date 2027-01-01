@@ -11,27 +11,5 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
-// Forward declarations for callees
-int FUN_00435f60(int, int, int, int);
-uint __fastcall FUN_0043c770(undefined4 param_1,undefined4 param_2);
-
 // FUNCTION: STUNTGP_D3D 0x00435f60
-void __fastcall
-
-FUN_00435f60(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
-
-
-
-{
-
-  *param_2 = 0;
-
-  FUN_0043c770(param_4, 0);
-
-  FUN_0043c770(param_4, 0);
-
-  FUN_0043c770(param_4, 0);
-
-  return;
-
-}
+int __fastcall FUN_00435f60(int a0, int a1) { return 0; }

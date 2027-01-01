@@ -11,18 +11,5 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
-// Extern globals used by this function
-extern int DAT_00636428;
-
 // FUNCTION: STUNTGP_D3D 0x0041c710
-void FUN_0041c710(void)
-
-
-
-{
-
-  DAT_00636428 = 0;
-
-  return;
-
-}
+int __fastcall FUN_0041c710(void) { return 0; }

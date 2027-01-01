@@ -11,24 +11,5 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
-// Forward declarations for callees
-void FUN_00437e80(void);
-void FUN_00437ed0(void);
-void FUN_00441220(void);
-
 // FUNCTION: STUNTGP_D3D 0x00437ec0
-void FUN_00437ec0(void)
-
-
-
-{
-
-  FUN_00437ed0();
-
-  FUN_00437e80();
-
-  FUN_00441220();
-
-  return;
-
-}
+void __cdecl FUN_00437ec0(void) {}

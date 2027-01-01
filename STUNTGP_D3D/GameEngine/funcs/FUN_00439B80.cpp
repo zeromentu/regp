@@ -11,35 +11,5 @@ typedef unsigned __int64 ulonglong;
 typedef long double float10;
 typedef int code(...);
 
-// Forward declarations for callees
-void __fastcall FUN_00438370(float *param_1);
-int FUN_00441320(void);
-
-// WARNING: Globals starting with '_' overlap smaller symbols at the same address
 // FUNCTION: STUNTGP_D3D 0x00439b80
-
-
-
-void FUN_00439b80(void)
-
-
-
-{
-
-  FUN_00441320();
-
-  FUN_00438370((float *)(1));
-
-  FUN_00438370((float *)(1));
-
-  FUN_00438370((float *)(1));
-
-  FUN_00438370(0);
-
-  FUN_00438370(0);
-
-  FUN_00438370(0);
-
-  return;
-
-}
+int __fastcall FUN_00439b80(int a0, int a1, int a2, int a3, int a4, int a5) { return 0; }
